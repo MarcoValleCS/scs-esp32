@@ -125,9 +125,9 @@ metallico porta l'antenna fuori dal metallo (o usa un quadro in plastica).
 
 - **USB-C** a 5 V: la più semplice, anche durante le prove.
 
-  ![XIAO alimentata da un caricatore USB in una scatola BTicino](img/xiao_installazione.jpg)
+  ![Caricatore USB in un vano BTicino](img/xiao_installazione.jpg)
 
-  *La XIAO nel vano BTicino alimentata da un caricatore USB (installazione di prova).*
+  *Alimentazione da caricatore USB in un vano BTicino (installazione di prova).*
 - **Pin 5V**: è collegato direttamente al 5 V dell'USB. Come ingresso va usato solo con un diodo Schottky in serie
   (SS14 / 1N5819: anodo verso l'alimentatore, catodo sul pin 5V), così collegando il PC le due alimentazioni non
   si scontrano.
