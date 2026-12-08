@@ -156,5 +156,4 @@ Il bridge per Alexa (luci Hue) **non dipende da Home Assistant**: funziona anche
 
 - Sul telefono: `~/stop-homeassistant.sh` in Termux (ferma Home Assistant e Mosquitto). Il
   telefono torna libero.
-- Ora sono disponibili le **applicazioni** (HACS, Music Assistant per raggruppare Echo e
-  Sonos, backup automatici su disco o cloud).
+- Ora sono disponibili le **applicazioni** (HACS, backup automatici su disco o cloud).

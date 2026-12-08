@@ -1,4 +1,4 @@
-# 15 — Pubblicare e mantenere il repository su GitHub
+# 14 — Pubblicare e mantenere il repository su GitHub
 
 Questa guida è per chi mantiene il progetto o vuole pubblicarne un fork. Il repository è già
 predisposto: README italiano e inglese, licenze, documentazione, CI, template per issue e pull

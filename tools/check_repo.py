@@ -50,7 +50,7 @@ REQUIRED_FILES = [
     "docs/README.md",
     "docs/01-hardware.md",
     "docs/13-prove-effettuate.md",
-    "docs/15-pubblicazione-github.md",
+    "docs/14-pubblicazione-github.md",
     "hardware/README.md",
     "hardware/BOM.md",
     "hardware/pcb/README_JLCPCB.md",
@@ -65,7 +65,6 @@ SECRET_FILES = [
     "secrets.h",
     "firmware/include/secrets.h",
     "firmware/secrets.h",
-    "hardware/multiroom-amp/esphome/secrets.yaml",
     ".env",
 ]
 

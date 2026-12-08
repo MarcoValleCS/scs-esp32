@@ -9,13 +9,6 @@ compile_commands.json
 *.bin
 *.map
 *.hex
-*.uf2
-
-# ESPHome / Zephyr
-.esphome/
-sdkconfig
-sdkconfig.old
-twister-out/
 
 # Python
 __pycache__/

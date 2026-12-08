@@ -4,8 +4,7 @@
 
 | Parte | Licenza | File |
 |---|---|---|
-| Software: `firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/`, `satellite-ble/` (escluso il modello qui sotto) | **MIT** | [`LICENSE`](LICENSE) |
-| Modello "Hey Jarvis": `satellite-ble/firmware/model/` | **Apache-2.0** (da esphome/micro-wake-word-models, autore Kevin Ahrendt) | [`satellite-ble/firmware/model/LICENSE-Apache-2.0.txt`](satellite-ble/firmware/model/LICENSE-Apache-2.0.txt) |
+| Software: `firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/` | **MIT** | [`LICENSE`](LICENSE) |
 | Hardware: `hardware/` (PCB SCS-FE1 v3, schema, Gerber, BOM, scatola DIN e gli script che li generano) | **CERN-OHL-P-2.0** (CERN Open Hardware Licence v2, permissiva) | [`hardware/LICENSE`](hardware/LICENSE) |
 | Documentazione: `README.md`, `README.en.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, `docs/`, immagini | **CC BY 4.0** | [`docs/LICENSE.md`](docs/LICENSE.md) |
 
@@ -33,9 +32,6 @@ note di licenza nei file sorgente e nei file di produzione).
 
 - Firmware: core Arduino per ESP32 di Espressif (LGPL-2.1), **PubSubClient** di Nick O'Leary (MIT).
 - Script Python: `schemdraw` (MIT), `matplotlib`, `numpy`, `manifold3d` (Apache-2.0).
-- Satellite vocale BLE: Zephyr RTOS (Apache-2.0), nRF Connect SDK di Nordic (LicenseRef-Nordic-5-Clause),
-  TensorFlow Lite Micro con il suo microfrontend e KissFFT (Apache-2.0 / BSD-3-Clause), CMSIS-NN
-  (Apache-2.0); per la prova dal PC `bleak` (MIT).
 
 ## Marchi
 

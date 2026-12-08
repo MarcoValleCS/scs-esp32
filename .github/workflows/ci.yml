@@ -24,7 +24,7 @@ jobs:
         run: python tools/check_repo.py
 
       - name: Sintassi degli script Python
-        run: python -m compileall -q hardware tools satellite-ble/tools
+        run: python -m compileall -q hardware tools
 
   firmware:
     name: Firmware (${{ matrix.env }})

@@ -107,14 +107,6 @@ Dettagli, misure e date in [`docs/13-prove-effettuate.md`](docs/13-prove-effettu
 |---|---|
 | ![Scatola DIN](hardware/enclosure/anteprima_3d.png) | ![Profilo della scatola](hardware/enclosure/anteprima_profilo.png) |
 
-**AMP504** — nodo multiroom da incasso che sostituisce l'amplificatore della filodiffusione BTicino:
-XIAO ESP32-S3, DAC PCM5102A e finale TPA3118D2 sui 24 V esistenti, 44 × 52 mm per la scatola 504,
-firmware ESPHome con Sendspin per Music Assistant. Pilota un Dayton PC83-8 (8 Ω) in una
-copertura stampata in 3D sulla vecchia scatola BTicino 506E del diffusore, oppure il diffusore
-BTicino da 22 Ω.
-Disegnata e verificata al calcolo, non ancora provata:
-[`hardware/multiroom-amp/`](hardware/multiroom-amp/README.md).
-
 La scheda è descritta da script Python: `gen_board.py` genera Gerber, BOM e CPL;
 `verifica_gerber.py` ricostruisce il circuito dai Gerber; `simula_frontend.py` simula ricezione,
 trasmissione e guasti; `gen_schematic.py` disegna lo schema e lo confronta con la netlist.
@@ -183,8 +175,7 @@ Procedura completa e problemi frequenti: [`docs/03-messa-in-servizio.md`](docs/0
 | [`docs/11-home-assistant-su-portatile.md`](docs/11-home-assistant-su-portatile.md) | Home Assistant OS su un vecchio portatile |
 | [`docs/12-xiao-esp32s3.md`](docs/12-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pin, firmware, alimentazione, guida DIN |
 | [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) | prove sull'impianto, misure, schede provate |
-| [`docs/14-satellite-vocale-ble.md`](docs/14-satellite-vocale-ble.md) | satellite vocale "Hey Jarvis" su XIAO nRF54L15 Sense via Bluetooth LE (sperimentale) |
-| [`docs/15-pubblicazione-github.md`](docs/15-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
+| [`docs/14-pubblicazione-github.md`](docs/14-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
 | [`CHANGELOG.md`](CHANGELOG.md) | versioni del firmware e dell'hardware |
 
 ## Struttura del repository
@@ -194,7 +185,7 @@ scs-esp32/
 ├─ README.md · README.en.md · CHANGELOG.md · NOTICE.md (licenze, crediti, marchi) · LICENSE (MIT)
 ├─ CONTRIBUTING.md · SECURITY.md · CODE_OF_CONDUCT.md · ROADMAP.md
 ├─ .github/                      ← CI (GitHub Actions), template issue e pull request
-├─ docs/                         ← documentazione (01–15 + indice), licenza CC BY 4.0
+├─ docs/                         ← documentazione (01–14 + indice), licenza CC BY 4.0
 ├─ firmware/                     ← PlatformIO
 │  ├─ README.md                  ← come compilare e caricare
 │  ├─ platformio.ini             ← ambienti esp32dev (A6, A4, DevKit) e xiao_esp32s3
@@ -212,10 +203,8 @@ scs-esp32/
 │  │  ├─ verifica_gerber.py · simula_frontend.py · pin1_check.py
 │  │  ├─ footprints/ · libraries/ ← footprint KiCad e JLC (vedi NOTICE.md)
 │  │  └─ preview_*.png · verifica_*.png
-│  ├─ enclosure/                 ← scatola DIN da 1 modulo (STL, STEP, FreeCAD + sorgente Python)
-│  └─ multiroom-amp/             ← AMP504: nodo multiroom per la scatola 504 (Gerber, BOM, CPL, ESPHome)
+│  └─ enclosure/                 ← scatola DIN da 1 modulo (STL, STEP, FreeCAD + sorgente Python)
 ├─ homeassistant/                ← esempi YAML e note per Home Assistant
-├─ satellite-ble/                ← satellite vocale BLE: firmware nRF54L15, integrazione HA, prova dal PC
 └─ tools/                        ← scs_tool.py, console_seriale.ps1, decodifica_backtrace.ps1, check_repo.py
 ```
 
@@ -247,8 +236,7 @@ il protocollo ufficiale OpenWebNet, supportato da Home Assistant e openHAB.
 
 ## Licenze
 
-- Software (`firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/`, `satellite-ble/` escluso il modello): **MIT** — [`LICENSE`](LICENSE)
-- Modello "Hey Jarvis" (`satellite-ble/firmware/model/`): **Apache-2.0** — [`LICENSE-Apache-2.0.txt`](satellite-ble/firmware/model/LICENSE-Apache-2.0.txt)
+- Software (`firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/`): **MIT** — [`LICENSE`](LICENSE)
 - Hardware (`hardware/`): **CERN-OHL-P-2.0** — [`hardware/LICENSE`](hardware/LICENSE)
 - Documentazione (`README.md`, `README.en.md`, `docs/` e file di comunità): **CC BY 4.0** — [`docs/LICENSE.md`](docs/LICENSE.md)
 

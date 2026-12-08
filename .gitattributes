@@ -16,7 +16,6 @@
 *.step binary
 *.FCStd binary
 *.FCBak binary
-*.tflite binary
 *.bin binary
 
 # I file generati di Gerber e foratura restano testuali (si leggono meglio).
@@ -29,7 +28,6 @@
 
 # File generati e librerie di terze parti: fuori dalle statistiche del linguaggio.
 hardware/pcb/gerber/** linguist-generated=true
-hardware/multiroom-amp/gerber/** linguist-generated=true
 hardware/pcb/schema_scs-fe1_v3.svg linguist-generated=true
 hardware/pcb/footprints/** linguist-vendored=true
 hardware/pcb/libraries/** linguist-vendored=true

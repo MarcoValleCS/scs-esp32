@@ -20,19 +20,12 @@ lì va considerato **progettato ma non provato**.
 - [ ] Provare il ponticello J3 "TX+" (carico 50 Ω) su un impianto con bus più "duro"
 - [ ] Misurare il comportamento su impianti diversi dal 2003 di prova (livelli, soglia, disturbi)
 
-## AMP504 (multiroom)
-
-- [ ] Ordinare due prototipi, provarli al banco e misurare temperatura e distorsione
-  (`hardware/multiroom-amp/README.md` §8)
-- [ ] Stampare la copertura del diffusore e verificare tenuta e acustica
-- [ ] Provare il firmware ESPHome con Music Assistant e Sendspin
-
 ## Documentazione e progetto
 
 - [x] README in inglese (`README.en.md`)
 - [x] File di comunità GitHub (contributi, sicurezza, template issue/PR)
 - [x] CI che compila il firmware e controlla link, versioni e sincronia dei sorgenti
-- [ ] Aggiungere foto reali della PCB montata e dell'installazione
+- [x] Aggiungere foto reali della PCB montata e dell'installazione
 - [ ] Tradurre in inglese i documenti principali, se c'è interesse
 
 Per proporre una voce nuova apri una issue con il template **Proposta / nuova funzione**.

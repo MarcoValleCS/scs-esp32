@@ -7,7 +7,6 @@ Tutto quello che serve per costruire le schede. Licenza **CERN-OHL-P-2.0**:
 |---|---|
 | [`pcb/`](pcb/) | **SCS-FE1 v3**: front-end per il bus SCS, 56 × 32 mm, schema, Gerber, BOM/CPL JLCPCB e gli script che generano tutto |
 | [`enclosure/`](enclosure/) | Scatola DIN da 1 modulo per PCB v3 + XIAO ESP32S3: STL, STEP e modello FreeCAD |
-| [`multiroom-amp/`](multiroom-amp/) | **AMP504**: nodo multiroom da incasso per la filodiffusione BTicino (XIAO ESP32-S3 + PCM5102A + TPA3118D2) |
 | [`BOM.md`](BOM.md) | Distinta completa dell'hardware, costi indicativi e alternative |
 
 ## La scheda in breve
@@ -57,10 +56,9 @@ python gen_schematic.py      # schema elettrico confrontato con la netlist
 ```
 
 Per la scatola: `python hardware/enclosure/gen_enclosure.py`.
-Per l'AMP504: `python hardware/multiroom-amp/gen_amp.py`.
 
 ## Stato
 
 La PCB v3 è **prodotta e provata** su un impianto reale del 2003 con KinCony KC868-A6 e Seeed XIAO
-ESP32S3. La scatola DIN e l'AMP504 sono disegnati e verificati al calcolo, ma **non ancora stampati o
-provati**. Dettagli e date: [`docs/13-prove-effettuate.md`](../docs/13-prove-effettuate.md).
+ESP32S3. La scatola DIN è disegnata e verificata al calcolo, ma **non ancora stampata**. Dettagli e
+date: [`docs/13-prove-effettuate.md`](../docs/13-prove-effettuate.md).

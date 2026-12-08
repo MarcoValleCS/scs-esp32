@@ -176,25 +176,3 @@ kit (breadboard, jumper, JST, millefori) → Amazon/AliExpress.
 4. (Solo a fine collaudo) installazione vicino al quadro con i 2 fili del BUS.
 
 Riferimenti: `docs/01-hardware.md` (schema dettagliato), `docs/03-messa-in-servizio.md` (procedura di collaudo).
-
----
-
-## 8. Filodiffusione multiroom (AMP504) ⚪
-
-Un nodo per stanza; dettagli, file per JLCPCB e firmware in
-[`multiroom-amp/README.md`](multiroom-amp/README.md).
-
-| Cosa | Quantità | Note |
-|---|---|---|
-| Scheda AMP504 montata da JLCPCB | 1 per stanza | 57 SMD da `multiroom-amp/jlc_bom.csv` |
-| Morsettiera a vite 3,5 mm 2 poli KF350 | 2 per stanza | C474892 (o montate da JLCPCB con `jlc_bom_full.csv`) |
-| Seeed XIAO ESP32-S3 (antenna esterna) | 1 per stanza | ESP32-S3R8, 8 MB flash, 8 MB PSRAM |
-| Header maschio 1×7, passo 2,54 mm | 2 per stanza | distanziale da 2,5 mm |
-| Alimentatore DIN 24 V | 1 | 2,5 A bastano per 6 nodi (40 W tutti a fondo scala), mai sopra 25 V |
-| Dayton Audio PC83-8 (3", 8 Ω) | 1 per stanza | Parts Express 295-156; ~16 € a dicembre 2026. Con i file pronti R10 = 4,7k, R11 = 3,3k; per tenere il diffusore BTicino da 22 Ω vedi la variante nel README |
-| Copertura stampata (piastra A + coperchio B) | 1 per stanza | `multiroom-amp/copertura/`, per scatola BTicino 506E; PETG, ~120 g (sottile) o ~220 g (profonda) se stampata piena |
-| Viti M3,5 × 25 per scatole da incasso + rondelle larghe DIN 9021 M4 (4,3 × 12) | 4 + 4 per stanza | piastra A sulle linguette della 506E |
-| Viti autofilettanti svasate 3 × 12 mm | 4 per stanza | coperchio B sulle colonnine di A |
-| Viti autofilettanti testa tonda 2,9 × 6,5 mm | 4 per stanza | driver sul distanziale (spessore flangia + 5 mm) |
-| Gommapiuma adesiva a celle chiuse 9 × 3 mm | ~1 m per stanza | tra muro e A, tra A e B |
-| Ovatta di poliestere, silicone o stucco | poco | ovatta nella cassa, sigillante per i tubi della scatola |

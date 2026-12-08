@@ -18,8 +18,7 @@ ha una versione inglese in [`../README.en.md`](../README.en.md).
 | [`11-home-assistant-su-portatile.md`](11-home-assistant-su-portatile.md) | Home Assistant OS su un vecchio portatile |
 | [`12-xiao-esp32s3.md`](12-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pin, firmware, alimentazione, guida DIN |
 | [`13-prove-effettuate.md`](13-prove-effettuate.md) | prove sull'impianto, misure, schede provate |
-| [`14-satellite-vocale-ble.md`](14-satellite-vocale-ble.md) | satellite vocale "Hey Jarvis" su XIAO nRF54L15 Sense via Bluetooth LE |
-| [`15-pubblicazione-github.md`](15-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
+| [`14-pubblicazione-github.md`](14-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
 
 ## Da dove iniziare
 

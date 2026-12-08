@@ -97,11 +97,6 @@ JLCPCB.
 |---|---|
 | ![Assembled SCS-FE1 v3](hardware/pcb/foto_scs-fe1_v3.jpg) | ![XIAO ESP32S3 with antenna](docs/img/xiao_esp32s3_antenna.jpg) |
 
-**AMP504** — recessed multiroom node replacing the BTicino filodiffusion amplifier: XIAO ESP32-S3,
-PCM5102A DAC and TPA3118D2 amplifier on the existing 24 V, 44 × 52 mm for the BTicino 504 box,
-ESPHome firmware with Sendspin for Music Assistant. Designed and verified by calculation, not built
-yet: [`hardware/multiroom-amp/`](hardware/multiroom-amp/README.md).
-
 The board is described by Python scripts: `gen_board.py` generates Gerber, BOM and CPL;
 `verifica_gerber.py` rebuilds the circuit from the Gerbers; `simula_frontend.py` simulates receive,
 transmit and faults; `gen_schematic.py` draws the schematic and checks it against the netlist.
@@ -171,7 +166,7 @@ The detailed documentation is in Italian. Start from [`docs/README.md`](docs/REA
 | [`docs/10-alexa.md`](docs/10-alexa.md) | Alexa with the emulated Hue bridge |
 | [`docs/12-xiao-esp32s3.md`](docs/12-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pins, firmware, power, DIN enclosure |
 | [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) | tests on the installation, measurements, boards |
-| [`docs/14-satellite-vocale-ble.md`](docs/14-satellite-vocale-ble.md) | "Hey Jarvis" BLE voice satellite on XIAO nRF54L15 Sense (experimental) |
+| [`docs/14-pubblicazione-github.md`](docs/14-pubblicazione-github.md) | how to publish and maintain the GitHub repository |
 | [`CHANGELOG.md`](CHANGELOG.md) | firmware and hardware versions |
 
 ## Repository layout
@@ -181,7 +176,7 @@ scs-esp32/
 ├─ README.md · README.en.md · CHANGELOG.md · NOTICE.md · LICENSE (MIT)
 ├─ CONTRIBUTING.md · SECURITY.md · CODE_OF_CONDUCT.md · ROADMAP.md
 ├─ .github/                      ← CI, issue and pull-request templates
-├─ docs/                         ← documentation (01–15 + index), CC BY 4.0
+├─ docs/                         ← documentation (01–14 + index), CC BY 4.0
 ├─ firmware/                     ← PlatformIO
 │  ├─ platformio.ini             ← esp32dev (A6, A4, DevKit) and xiao_esp32s3 environments
 │  ├─ include/config.h           ← board profiles, defaults, Bluetooth
@@ -189,10 +184,8 @@ scs-esp32/
 ├─ firmware_arduino_ide/         ← the same firmware for Arduino IDE
 ├─ hardware/                     ← CERN-OHL-P-2.0
 │  ├─ pcb/                       ← SCS-FE1 v3
-│  ├─ enclosure/                 ← 1-module DIN enclosure (STL, STEP, FreeCAD)
-│  └─ multiroom-amp/             ← AMP504 multiroom node
+│  └─ enclosure/                 ← 1-module DIN enclosure (STL, STEP, FreeCAD)
 ├─ homeassistant/                ← YAML examples
-├─ satellite-ble/                ← BLE voice satellite firmware and HA integration
 └─ tools/                        ← frame tool, serial console, backtrace decoder, repo checks
 ```
 
@@ -225,8 +218,7 @@ F454) with the official OpenWebNet protocol, supported by Home Assistant and ope
 
 ## Licenses
 
-- Software (`firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/`, `satellite-ble/` except the model): **MIT** — [`LICENSE`](LICENSE)
-- "Hey Jarvis" model (`satellite-ble/firmware/model/`): **Apache-2.0** — [`LICENSE-Apache-2.0.txt`](satellite-ble/firmware/model/LICENSE-Apache-2.0.txt)
+- Software (`firmware/`, `firmware_arduino_ide/`, `tools/`, `homeassistant/`): **MIT** — [`LICENSE`](LICENSE)
 - Hardware (`hardware/`): **CERN-OHL-P-2.0** — [`hardware/LICENSE`](hardware/LICENSE)
 - Documentation (`README.md`, `README.en.md`, `docs/` and community files): **CC BY 4.0** — [`docs/LICENSE.md`](docs/LICENSE.md)
 

@@ -32,12 +32,10 @@ Le prove sull'impianto sono in [`docs/13-prove-effettuate.md`](docs/13-prove-eff
 | PCB SCS-FE1 v2 | ❌ non funziona (footprint specchiati, C1 sul nodo di misura); file rimossi |
 | Front-end v1 su millefori | storico, non usarlo |
 | Scatola DIN da 1 modulo per PCB v3 + XIAO (5/12/2026; accoppiamento XIAO verificato il 7/12/2026: USB-C mid-mount, ingombro 5,0 mm, finestra 11 mm, asole per lo stagno; 8/12/2026: molla DIN da 1,6 mm invece di 1,4, modello FreeCAD modificabile e STEP) | ⚪ disegnata, non ancora stampata |
-| **AMP504 v1** (8/12/2026): nodo multiroom per la scatola 504, XIAO ESP32-S3 + PCM5102A + TPA3118D2 a 24 V, firmware ESPHome Sendspin ([`hardware/multiroom-amp/`](hardware/multiroom-amp/README.md)). Diffusore Dayton PC83-8 da 8 Ω (R10 4,7k, R11 3,3k: 4,3 W); variante per il diffusore BTicino da 22 Ω (R10 10k, R11 5,1k: 3,75 W) | ⚪ disegnata e verificata al calcolo, non ancora ordinata |
-| Copertura stampata per il PC83-8 sulla scatola BTicino 506E (8/12/2026): piastra fissata alle 4 linguette + coperchio con griglia; versione sottile (sporge 19 mm, 0,57 L) e profonda (65 mm, 1,26 L) ([`hardware/multiroom-amp/copertura/`](hardware/multiroom-amp/README.md#12-diffusore-dayton-pc83-8-e-copertura-stampata)) | ⚪ disegnata, non ancora stampata; misure di driver e linguette stimate |
 
 ## Repository
 
 | Data | Novità |
 |---|---|
-| 8/12/2026 | Preparazione della pubblicazione su GitHub: README italiano e inglese, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, template per issue e pull request, CI (link, versioni, sincronia dei sorgenti, build dei due ambienti PlatformIO), `docs/15-pubblicazione-github.md`. Verificata la compilazione PlatformIO 6.13.0 di `esp32dev` e `xiao_esp32s3`. |
+| 8/12/2026 | Preparazione della pubblicazione su GitHub: README italiano e inglese, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, template per issue e pull request, CI (link, versioni, sincronia dei sorgenti, build dei due ambienti PlatformIO), `docs/14-pubblicazione-github.md`. Verificata la compilazione PlatformIO 6.13.0 di `esp32dev` e `xiao_esp32s3`. |
 | 8/12/2026 | Aggiunte foto reali: PCB SCS-FE1 v3 montata e cablata, XIAO con antenna esterna, attuatore BTicino del controllo carichi, installazione con alimentatore USB e schermate di Alexa e Home Assistant (`hardware/pcb/foto_*.jpg`, `docs/img/`). |

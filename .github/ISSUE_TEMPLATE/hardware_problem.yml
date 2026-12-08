@@ -28,7 +28,6 @@ body:
         - SCS-FE1 v2 (non funzionante)
         - Front-end v1 su millefori
         - Scatola DIN stampata
-        - AMP504 (multiroom)
         - Altro
     validations:
       required: true

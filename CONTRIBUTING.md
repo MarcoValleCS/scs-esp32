@@ -48,7 +48,7 @@ Dalla radice del repository:
 
 ```bash
 python tools/check_repo.py
-python -m compileall -q hardware tools satellite-ble/tools
+python -m compileall -q hardware tools
 ```
 
 Per il firmware:
