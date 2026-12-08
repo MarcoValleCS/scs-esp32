@@ -38,6 +38,10 @@ e trasmissione ok. Il comando `stat` mostra anche da quanto è accesa e il motiv
 - Il LED giallo lampeggia lento con il WiFi collegato, veloce senza rete.
 - Il pin THR si può cambiare da seriale (`thr pin <n>` + `save`); sulla XIAO sono accettati D0–D5 e D8–D10.
 
+![PCB SCS-FE1 v3 con i fili di J2](../hardware/pcb/foto_scs-fe1_v3_collegata.jpg)
+
+*La PCB v3 con i cinque fili di J2, pronta per la XIAO (foto dell'impianto di prova).*
+
 ## 2. Firmware
 
 Il profilo si sceglie da solo: compilando per la scheda **XIAO_ESP32S3** il firmware usa il profilo 3,
@@ -73,7 +77,8 @@ arduino-cli compile --fqbn esp32:esp32:XIAO_ESP32S3 firmware_arduino_ide/SCS_ESP
 arduino-cli upload  --fqbn esp32:esp32:XIAO_ESP32S3 -p COM9 firmware_arduino_ide/SCS_ESP32
 ```
 
-**PlatformIO**: `pio run -e xiao_esp32s3 -t upload` (ambiente aggiunto ma non ancora provato).
+**PlatformIO**: `pio run -e xiao_esp32s3 -t upload` (compila con PlatformIO 6.13.0 dall'8/12/2026;
+non ancora caricato su hardware).
 
 ## 3. Passaggio dalla A6
 
@@ -112,9 +117,17 @@ collegata). Se il broker è solo spento, i tentativi si diradano fino a uno ogni
 La XIAO ESP32S3 usa l'antenna esterna con connettore U.FL inclusa nella confezione: montala sempre. In un quadro
 metallico porta l'antenna fuori dal metallo (o usa un quadro in plastica).
 
+![XIAO ESP32S3 con antenna esterna](img/xiao_esp32s3_antenna.jpg)
+
+*La XIAO con l'antenna esterna collegata al connettore U.FL.*
+
 ## 5. Alimentazione
 
 - **USB-C** a 5 V: la più semplice, anche durante le prove.
+
+  ![XIAO alimentata da un caricatore USB in una scatola BTicino](img/xiao_installazione.jpg)
+
+  *La XIAO nel vano BTicino alimentata da un caricatore USB (installazione di prova).*
 - **Pin 5V**: è collegato direttamente al 5 V dell'USB. Come ingresso va usato solo con un diodo Schottky in serie
   (SS14 / 1N5819: anodo verso l'alimentatore, catodo sul pin 5V), così collegando il PC le due alimentazioni non
   si scontrano.

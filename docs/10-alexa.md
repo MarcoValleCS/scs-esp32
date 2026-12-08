@@ -23,6 +23,11 @@ account, niente abbonamento, e **non serve Home Assistant** (funziona anche a te
 3. Sulla seriale `hue` mostra quante ricerche dell'Echo hanno avuto risposta e quante richieste
    sono arrivate: se dopo il rilevamento sono ancora 0, l'Echo non vede la scheda (vedi §5).
 
+![Le luci SCS nell'app Alexa](img/alexa_dispositivi.png)
+
+*Le luci SCS nell'app Alexa dopo il rilevamento del bridge. I nomi delle stanze sono quelli
+dell'impianto di prova; con `name` puoi dare quelli che preferisci.*
+
 ## 3. Comandi
 
 | Frase | Effetto |

@@ -40,3 +40,4 @@ Le prove sull'impianto sono in [`docs/13-prove-effettuate.md`](docs/13-prove-eff
 | Data | Novità |
 |---|---|
 | 8/12/2026 | Preparazione della pubblicazione su GitHub: README italiano e inglese, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, template per issue e pull request, CI (link, versioni, sincronia dei sorgenti, build dei due ambienti PlatformIO), `docs/15-pubblicazione-github.md`. Verificata la compilazione PlatformIO 6.13.0 di `esp32dev` e `xiao_esp32s3`. |
+| 8/12/2026 | Aggiunte foto reali: PCB SCS-FE1 v3 montata e cablata, XIAO con antenna esterna, attuatore BTicino del controllo carichi, installazione con alimentatore USB e schermate di Alexa e Home Assistant (`hardware/pcb/foto_*.jpg`, `docs/img/`). |

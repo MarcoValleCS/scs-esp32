@@ -143,6 +143,12 @@ Nel quadro dell'utente di riferimento: 1× **F421** (centralina controllo carich
   **A e PL** risponde ai comandi standard come un attuatore a 1 relè (*Guida MyHome comfort*, BTicino).
   Fonti: *Guida My Home Gestione Energia* e catalogo *R 9400P Sistema SCS Automazione e Gestione
   Energia* (BTicino, inizio anni 2000).
+
+  ![Attuatore BTicino del controllo carichi con i configuratori](img/attuatore_f412.jpg)
+
+  *Un attuatore BTicino del controllo carichi: i configuratori sono sotto lo sportellino e vanno
+  letti a quadro spento. Servono a capire se, oltre a `CC`, ci sono anche `A` e `PL`.*
+
 - **Conseguenza principale (verificata il 8/11/2026 sulle guide BTicino):** in un impianto di solo
   controllo carichi, come quello del 2003, i F412 hanno di solito **solo il configuratore `CC`**:
   **senza A/PL non rispondono ai comandi `send A PL ...`** (non hanno un indirizzo luce). Prima di

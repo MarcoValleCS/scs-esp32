@@ -23,6 +23,15 @@ La scheda non alimenta l'ESP32: serve un alimentatore separato (USB 5 V per la X
 KC868-A6). Tutti i dettagli elettrici e la taratura sono in
 [`docs/01-hardware.md`](../docs/01-hardware.md).
 
+## Foto
+
+| PCB SCS-FE1 v3 montata da JLCPCB | PCB con i fili di J2 |
+|---|---|
+| ![PCB SCS-FE1 v3 reale](pcb/foto_scs-fe1_v3.jpg) | ![PCB con i fili di J2](pcb/foto_scs-fe1_v3_collegata.jpg) |
+
+Altre foto dell'installazione: [`docs/12`](../docs/12-xiao-esp32s3.md),
+[`docs/10`](../docs/10-alexa.md) e [`docs/04`](../docs/04-home-assistant.md).
+
 ## Come ordinarla
 
 Guida passo passo per JLCPCB (Gerber, BOM, CPL, controllo dell'anteprima, strada A/B per i THT):

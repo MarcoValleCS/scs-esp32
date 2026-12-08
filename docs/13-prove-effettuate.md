@@ -105,3 +105,19 @@ Si rilanciano dopo ogni modifica:
 | `tools/scs_tool.py` | costruisce e decodifica trame, analizza i log |
 | `tools/check_repo.py` | link relativi, versioni, sincronia dei sorgenti, file essenziali |
 | GitHub Actions (`.github/workflows/ci.yml`) | `check_repo.py`, sintassi Python e compilazione dei due ambienti PlatformIO |
+
+## 7. Foto
+
+Foto reali dell'8/12/2026, scattate durante le prove:
+
+| Foto | Cosa mostra |
+|---|---|
+| [`../hardware/pcb/foto_scs-fe1_v3.jpg`](../hardware/pcb/foto_scs-fe1_v3.jpg) | PCB SCS-FE1 v3 montata da JLCPCB, vista dal lato componenti |
+| [`../hardware/pcb/foto_scs-fe1_v3_collegata.jpg`](../hardware/pcb/foto_scs-fe1_v3_collegata.jpg) | la stessa PCB con i cinque fili di J2 |
+| [`img/xiao_esp32s3_antenna.jpg`](img/xiao_esp32s3_antenna.jpg) | XIAO ESP32S3 con l'antenna esterna U.FL |
+| [`img/attuatore_f412.jpg`](img/attuatore_f412.jpg) | attuatore BTicino del controllo carichi e i suoi configuratori |
+| [`img/xiao_installazione.jpg`](img/xiao_installazione.jpg) | la XIAO in un vano BTicino alimentata da un caricatore USB |
+| [`img/alexa_dispositivi.png`](img/alexa_dispositivi.png) | le luci SCS nell'app Alexa |
+| [`img/home_assistant_luci.png`](img/home_assistant_luci.png) | le luci SCS nella dashboard di Home Assistant |
+
+I nomi delle stanze nelle schermate sono quelli dell'impianto di prova.

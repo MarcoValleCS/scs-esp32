@@ -93,6 +93,10 @@ JLCPCB.
 
 ![SCS-FE1 v3 schematic](hardware/pcb/schema_scs-fe1_v3.png)
 
+| Assembled SCS-FE1 v3 (JLCPCB) | XIAO ESP32S3 with external antenna |
+|---|---|
+| ![Assembled SCS-FE1 v3](hardware/pcb/foto_scs-fe1_v3.jpg) | ![XIAO ESP32S3 with antenna](docs/img/xiao_esp32s3_antenna.jpg) |
+
 **AMP504** — recessed multiroom node replacing the BTicino filodiffusion amplifier: XIAO ESP32-S3,
 PCM5102A DAC and TPA3118D2 amplifier on the existing 24 V, 44 × 52 mm for the BTicino 504 box,
 ESPHome firmware with Sendspin for Music Assistant. Designed and verified by calculation, not built

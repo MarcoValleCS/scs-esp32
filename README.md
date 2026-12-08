@@ -99,6 +99,10 @@ Dettagli, misure e date in [`docs/13-prove-effettuate.md`](docs/13-prove-effettu
 |---|---|
 | ![PCB SCS-FE1 v3, fronte](hardware/pcb/preview_top.png) | ![PCB SCS-FE1 v3, retro](hardware/pcb/preview_bottom.png) |
 
+| PCB reale, montata da JLCPCB | PCB con i fili di J2 |
+|---|---|
+| ![PCB SCS-FE1 v3 reale](hardware/pcb/foto_scs-fe1_v3.jpg) | ![PCB con i fili di J2](hardware/pcb/foto_scs-fe1_v3_collegata.jpg) |
+
 | Scatola DIN da 1 modulo (anteprima) | Profilo |
 |---|---|
 | ![Scatola DIN](hardware/enclosure/anteprima_3d.png) | ![Profilo della scatola](hardware/enclosure/anteprima_profilo.png) |

@@ -89,6 +89,11 @@ riconosce dalle trame: **luce**, **dimmer** (se compaiono livelli) o **tapparell
          message: "Bus SCS: {{ states('sensor.scs_bridge_bus_scs_diagnosi') }}"
    ```
 
+![Le luci SCS in Home Assistant](img/home_assistant_luci.png)
+
+*Le luci SCS nella dashboard "Luci" di Home Assistant. I nomi delle stanze sono quelli
+dell'impianto di prova.*
+
 ## 3. Configurazione manuale (alternativa, senza discovery)
 
 Vedi `homeassistant/esempi_home_assistant.yaml`: contiene una `mqtt light` completa e alcune automazioni
