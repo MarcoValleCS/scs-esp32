@@ -98,6 +98,28 @@ def iter_files(suffix: str):
         yield path
 
 
+def exists_exact(path: Path) -> bool:
+    """True se il percorso esiste con esattamente le maiuscole/minuscole indicate.
+
+    Su Windows il filesystem non distingue maiuscole e minuscole: un link
+    `Docs/01.md` funzionerebbe in locale ma fallirebbe su Linux (CI e GitHub).
+    """
+    try:
+        rel = path.resolve().relative_to(ROOT.resolve())
+    except ValueError:
+        return path.exists()
+    current = ROOT
+    for part in rel.parts:
+        try:
+            names = {p.name for p in current.iterdir()}
+        except OSError:
+            return False
+        if part not in names:
+            return False
+        current = current / part
+    return True
+
+
 def check_links() -> None:
     global checks
     for md in iter_files(".md"):
@@ -115,8 +137,8 @@ def check_links() -> None:
                 continue
             checks += 1
             target = (md.parent / target_part).resolve()
-            if not target.exists():
-                error(f"{rel(md)}: link non trovato -> {link}")
+            if not exists_exact(target):
+                error(f"{rel(md)}: link non trovato (controlla anche le maiuscole) -> {link}")
 
 
 def check_firmware_sync() -> None:
