@@ -1,0 +1,110 @@
+# ============================================================================
+# SCS-ESP32 — esempi per Home Assistant (configurazione YAML)
+#
+# Due possibilità:
+#  1) AUTO-DISCOVERY (consigliata): se sul firmware è attivo MQTT_DISCOVERY=1
+#     luci, dimmer, tapparelle e pulsanti imparati dal bus (e quelli di
+#     DEVICES[]) compaiono da soli, non serve nulla qui.
+#  2) CONFIGURAZIONE MANUALE: come negli esempi sotto.
+#
+# Sostituisci:
+#   scscasa     -> il tuo id (config.h / comando CLI `id`)
+#   192.168.1.50-> l'IP del tuo broker MQTT (solo se serve)
+#   2.5 / 1.1   -> gli indirizzi A.PL delle tue luci
+# ============================================================================
+
+mqtt:
+  light:
+    # --- Luce ON/OFF semplice (attuatore SCS) ---
+    - name: "Luce Cucina"
+      unique_id: scs_25
+      state_topic: "scs/scscasa/state/2.5"
+      command_topic: "scs/scscasa/set/2.5"
+      payload_on: "ON"
+      payload_off: "OFF"
+      state_on: "ON"
+      state_off: "OFF"
+      availability_topic: "scs/scscasa/online"
+      payload_available: "online"
+      payload_not_available: "offline"
+      optimistic: false
+      retain: false
+      qos: 0
+
+    # --- Dimmer SCS (con luminosità) ---
+    - name: "Luce Studio"
+      unique_id: scs_31
+      state_topic: "scs/scscasa/state/3.1"
+      command_topic: "scs/scscasa/set/3.1"
+      brightness_state_topic: "scs/scscasa/brightness/3.1"
+      brightness_command_topic: "scs/scscasa/dim/3.1"
+      brightness_scale: 255
+      payload_on: "ON"
+      payload_off: "OFF"
+      availability_topic: "scs/scscasa/online"
+      optimistic: true      # metti false se il tuo dimmer riporta lo stato sul bus
+
+# ----------------------------------------------------------------------------
+# Automazioni di esempio
+# ----------------------------------------------------------------------------
+automation:
+  # Accendi la luce del soggiorno 15 minuti dopo il tramonto
+  - alias: "SCS — Luce sala al tramonto"
+    trigger:
+      - platform: sun
+        event: sunset
+        offset: "+00:15:00"
+    action:
+      - service: light.turn_on
+        target:
+          entity_id: light.luce_cucina
+
+  # Spegni tutte le luci SCS quando non c'è nessuno in casa
+  - alias: "SCS — Spegni tutto quando esco"
+    trigger:
+      - platform: state
+        entity_id: person.tuo_nome          # la tua persona in HA
+        to: "not_home"
+        for: "00:05:00"
+    action:
+      - service: light.turn_off
+        target:
+          entity_id:
+            - light.luce_cucina
+            - light.luce_studio
+
+  # Notifica allo smartphone quando suona il campanello
+  - alias: "SCS — Notifica campanello"
+    trigger:
+      - platform: mqtt
+        topic: "scs/scscasa/event/campanello"
+    action:
+      - service: notify.mobile_app_tuo_telefono   # il tuo telefono (app Companion)
+        data:
+          title: "Campanello"
+          message: "Qualcuno suona alla porta ({{ trigger.payload }})"
+
+  # Log delle temperature termosonde
+  - alias: "SCS — Log temperatura"
+    trigger:
+      - platform: mqtt
+        topic: "scs/scscasa/event/temperatura"
+    action:
+      - service: logbook.log
+        data:
+          name: "SCS temperatura"
+          message: "{{ trigger.payload }}"
+
+# ----------------------------------------------------------------------------
+# Esempio: interruttore "scenario" che invia una trama grezza
+# (utile per scenari/toggle appresi con lo sniffer)
+# ----------------------------------------------------------------------------
+template:
+  - button:
+      - name: "SCS Scenario sera"
+        unique_id: scs_scenario_sera
+        press:
+          - service: mqtt.publish
+            data:
+              topic: "scs/scscasa/raw/set"
+              payload: "A8 25 00 12 00 37 A3"   # <- sostituisci con la tua trama appresa

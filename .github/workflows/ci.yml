@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controlli:
+    name: Controlli repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Link, versioni e sincronia dei sorgenti
+        run: python tools/check_repo.py
+
+      - name: Sintassi degli script Python
+        run: python -m compileall -q hardware tools satellite-ble/tools
+
+  firmware:
+    name: Firmware (${{ matrix.env }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - env: esp32dev
+            scheda: KinCony KC868-A6 / ESP32 DevKit
+          - env: xiao_esp32s3
+            scheda: Seeed XIAO ESP32S3
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache di PlatformIO
+        uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: platformio-${{ runner.os }}-${{ hashFiles('firmware/platformio.ini') }}
+          restore-keys: platformio-${{ runner.os }}-
+
+      - name: Installa PlatformIO
+        run: pip install platformio
+
+      - name: Compila ${{ matrix.scheda }}
+        working-directory: firmware
+        run: pio run -e ${{ matrix.env }}
+
+      - name: Salva il firmware compilato
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware-${{ matrix.env }}
+          path: firmware/.pio/build/${{ matrix.env }}/firmware.bin
+          if-no-files-found: warn

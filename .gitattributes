@@ -1,0 +1,35 @@
+# Normalizza i fine riga: LF nel repository, CRLF solo per gli script Windows.
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# File binari: niente diff, niente conversione di fine riga.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.stl binary
+*.step binary
+*.FCStd binary
+*.FCBak binary
+*.tflite binary
+*.bin binary
+
+# I file generati di Gerber e foratura restano testuali (si leggono meglio).
+*.gbr text
+*.drl text
+*.svg text
+
+# GitHub: lo sketch Arduino è C++.
+*.ino linguist-language=C++
+
+# File generati e librerie di terze parti: fuori dalle statistiche del linguaggio.
+hardware/pcb/gerber/** linguist-generated=true
+hardware/multiroom-amp/gerber/** linguist-generated=true
+hardware/pcb/schema_scs-fe1_v3.svg linguist-generated=true
+hardware/pcb/footprints/** linguist-vendored=true
+hardware/pcb/libraries/** linguist-vendored=true

@@ -1,0 +1,61 @@
+ISTRUZIONI — SCS_ESP32 con Arduino IDE
+=======================================
+
+Questa cartella contiene lo sketch già pronto per l'Arduino IDE.
+
+1) INSTALLA ARDUINO IDE (2.x):
+   https://www.arduino.cc/en/software
+
+2) AGGIUNGI IL SUPPORTO ESP32:
+   File > Preferenze > "Additional boards manager URLs":
+     https://espressif.github.io/arduino-esp32/package_esp32_index.json
+   Strumenti > Board > Boards Manager > cerca "esp32" >
+     installa "esp32 by Espressif Systems" (versione 2.x o 3.x, va bene).
+
+3) INSTALLA LA LIBRERIA MQTT:
+   Sketch > Include Library > Manage Libraries > cerca "PubSubClient" >
+     installa "PubSubClient" di Nick O'Leary.
+
+4) APRI LO SKETCH:
+   File > Apri... > SCS_ESP32.ino   (in questa cartella)
+
+5) SELEZIONA LA SCHEDA E LA PORTA:
+   Strumenti > Board > ESP32 Arduino > "ESP32 Dev Module"
+   Strumenti > Partition Scheme > "Huge APP (3MB No OTA/1MB SPIFFS)"
+     (obbligatorio con il Bluetooth attivo, BLE_ENABLED 1 in config.h:
+      altrimenti la compilazione si ferma con "Sketch too big")
+   Strumenti > Port > la COM della KC868-A6 (chip CH340C; se non compare,
+   installa il driver CH340 da https://www.wch-ic.com/downloads/CH341SER_ZIP.html)
+
+6) CARICA:
+   Collega USB + alimentazione 12 V, premi l'icona "Upload" (freccia).
+   Se l'upload non parte: tieni premuto il pulsante S2 (PROG) mentre parte
+   la scrittura, poi rilascia quando compare "Connecting...".
+
+7) MONITOR SERIALE:
+   Strumenti > Monitor Seriale, velocità 115200.
+   Comandi utili:  help | stat | mon on | send 2 5 on | pins 32 33 | thr 70
+
+SEEED XIAO ESP32S3 (al posto della A6, vedi docs/12-xiao-esp32s3.md):
+   Strumenti > Board > esp32 > "XIAO_ESP32S3"
+   USB CDC On Boot = Enabled, Partition Scheme = "Default with spiffs
+   (3MB APP/1.5MB SPIFFS)" (sono gia' i default). Porta: la COM della XIAO.
+   Il firmware sceglie da solo il profilo 3: D0=THR, D1=RX, D3=TX.
+   Se l'upload non parte: tieni BOOT, premi RESET, rilascia BOOT, riprova.
+
+NOTE:
+- Il profilo scheda si sceglie da solo (config.h): XIAO_ESP32S3 -> profilo 3,
+  qualsiasi altra scheda -> KinCony KC868-A6 (BOARD_PROFILE 2):
+  RX=GPIO32 (porta TEM./HUMI. 1), TX=GPIO33 (TEM./HUMI. 2).
+- Dopo ogni modifica alle sorgenti in ../firmware/ lancia aggiorna.ps1
+  per riallineare i file di questo sketch.
+- PCB v3: la soglia di ricezione si regola con il comando "thr <0..100>"
+  (default 70 = bus a ~24 V). GPIO13 (header P17 della A6) genera il PWM
+  della soglia: va collegato al pin THR del front-end.
+- Dal firmware 0.11 il TX genera impulsi SCS da 34 us: serve la PCB v3
+  (la v2 non funziona, vedi docs/09).
+- Bluetooth: dal telefono Android, app "Serial Bluetooth Terminal", dispositivo
+  "SCS-ESP32", PIN = BLE_PASSKEY di config.h (CAMBIALO). Comandi: on/off/toggle/
+  dim/list/help. Guida completa: docs/08-bluetooth-android.md
+- Il vecchio test di loopback (filo tra le due porte DATA) non vale piu':
+  il collaudo si fa con la PCB v3 sul bus seguendo docs/03 e docs/06.

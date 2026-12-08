@@ -1,0 +1,39 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Questo satellite è già configurato.",
+      "no_devices_found": "Nessun satellite vocale BLE nelle vicinanze.",
+      "not_supported": "Questo dispositivo Bluetooth non è un satellite vocale BLE."
+    },
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Aggiungere il satellite vocale {name}?"
+      },
+      "user": {
+        "data": {
+          "address": "Satellite"
+        },
+        "description": "Scegli il satellite da aggiungere."
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "pipeline": {
+        "name": "Assistente",
+        "state": {
+          "preferred": "Preferito"
+        }
+      },
+      "vad_sensitivity": {
+        "name": "Rilevamento fine frase",
+        "state": {
+          "aggressive": "Rapido",
+          "default": "Predefinito",
+          "relaxed": "Paziente"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+name: Bug firmware
+description: Qualcosa non funziona nel firmware o nell'integrazione (MQTT, Home Assistant, Alexa, web, BLE)
+title: "[Bug] "
+labels: ["bug", "firmware"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione. Prima di continuare, controlla
+        `docs/03-messa-in-servizio.md` e `docs/13-prove-effettuate.md` nel repository:
+        molte domande trovano già risposta lì.
+
+        **Non incollare password WiFi/MQTT, token o indirizzi IP pubblici.**
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Prima di aprire la issue
+      options:
+        - label: Ho letto la documentazione e cercato tra le issue esistenti.
+          required: true
+        - label: Ho rimosso credenziali e dati personali da log e screenshot.
+          required: true
+
+  - type: dropdown
+    id: scheda
+    attributes:
+      label: Scheda ESP32
+      options:
+        - KinCony KC868-A6 v1.4SP
+        - Seeed XIAO ESP32S3
+        - KinCony KC868-A4
+        - ESP32 DevKit generica
+        - Altro / non so
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frontend
+    attributes:
+      label: Front-end
+      options:
+        - PCB SCS-FE1 v3
+        - PCB SCS-FE1 v2 (non funzionante)
+        - Front-end v1 su millefori
+        - Solo ricezione / altro
+    validations:
+      required: true
+
+  - type: input
+    id: versione
+    attributes:
+      label: Versione firmware
+      description: L'output di `stat` (es. 0.17.5)
+      placeholder: "0.17.5"
+    validations:
+      required: true
+
+  - type: input
+    id: soglia
+    attributes:
+      label: Soglia `thr` e stato del bus
+      description: Valore di `thr` e risultato di `bustest`, se disponibili
+      placeholder: "thr 74, bustest RX ok / TX ok"
+
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Descrizione del problema
+      description: Cosa succede, cosa ti aspettavi e come riprodurlo
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log del monitor seriale
+      description: Incolla le righe rilevanti (`mon on`, `bustest`, `stat`, `/hue`)
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto o screenshot
+      description: Trascina qui le immagini (cablaggio, schermata Home Assistant, registro del bridge Hue)
+    validations:
+      required: false

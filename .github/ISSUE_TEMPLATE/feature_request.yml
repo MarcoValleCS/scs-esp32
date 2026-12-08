@@ -1,0 +1,49 @@
+name: Proposta / nuova funzione
+description: Idee per firmware, hardware, documentazione o integrazioni
+title: "[Proposta] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descrivi il problema che vuoi risolvere prima della soluzione: aiuta a capire se esiste già
+        un modo per farlo con il progetto attuale.
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual è il problema o la necessità?
+      description: Es. "Con il mio impianto non riesco a..." oppure "Sarebbe utile poter..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Soluzione proposta
+      description: Come immagini che dovrebbe funzionare
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Alternative considerate
+      description: Altri modi per ottenere lo stesso risultato, o progetti esistenti
+    validations:
+      required: false
+
+  - type: dropdown
+    id: ambito
+    attributes:
+      label: Ambito
+      options:
+        - Firmware
+        - Hardware / PCB
+        - Documentazione
+        - Home Assistant / MQTT
+        - Alexa / Hue
+        - Tool e script
+        - Altro
+    validations:
+      required: true

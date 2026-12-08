@@ -1,0 +1,11 @@
+(footprint "D_SMA"
+	(version 20260206)
+	(generator "scs-fe1")
+	(layer "F.Cu")
+	(descr "Diode SMA (DO-214AC), pad come Diode_SMD:D_SMA di KiCad; pad 1 = catodo")
+	(fp_line (start -3.51 -1.65) (end 2 -1.65) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -3.51 1.65) (end 2 1.65) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -3.51 -1.65) (end -3.51 1.65) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(pad "1" smd roundrect (at -2 0) (size 2.5 1.8) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.139))
+	(pad "2" smd roundrect (at 2 0) (size 2.5 1.8) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.139))
+)

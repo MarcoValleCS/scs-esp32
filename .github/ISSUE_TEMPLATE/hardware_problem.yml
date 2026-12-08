@@ -1,0 +1,72 @@
+name: Problema hardware
+description: La PCB SCS-FE1, la scatola DIN o un cablaggio non funzionano come descritto
+title: "[Hardware] "
+labels: ["hardware"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per i problemi elettrici indica sempre revisione della PCB, come è stata prodotta e le misure
+        fatte. **Non lavorare sul bus o nel quadro con la 230 V inserita.**
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Prima di aprire la issue
+      options:
+        - label: Ho letto `hardware/pcb/README_JLCPCB.md` e `docs/01-hardware.md`.
+          required: true
+        - label: Ho rimosso dati personali e credenziali da foto e log.
+          required: true
+
+  - type: dropdown
+    id: revisione
+    attributes:
+      label: Revisione della scheda
+      options:
+        - SCS-FE1 v3
+        - SCS-FE1 v2 (non funzionante)
+        - Front-end v1 su millefori
+        - Scatola DIN stampata
+        - AMP504 (multiroom)
+        - Altro
+    validations:
+      required: true
+
+  - type: dropdown
+    id: produzione
+    attributes:
+      label: Come è stata prodotta
+      options:
+        - JLCPCB, SMD + THT montati
+        - JLCPCB, solo SMD (THT saldati da me)
+        - Saldata a mano
+        - Breadboard / millefori
+        - Non applicabile
+    validations:
+      required: true
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: Cosa non funziona
+      description: Sintomo, condizioni e cosa hai già provato
+    validations:
+      required: true
+
+  - type: textarea
+    id: misure
+    attributes:
+      label: Misure
+      description: Tensione del bus a riposo, tensione durante un bit "0", soglia `thr`, correnti, temperatura
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto
+      description: Fronte e retro della PCB, cablaggio, punti di misura
+    validations:
+      required: false

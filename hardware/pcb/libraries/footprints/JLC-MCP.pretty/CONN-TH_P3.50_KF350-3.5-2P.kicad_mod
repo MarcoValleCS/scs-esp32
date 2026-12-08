@@ -1,0 +1,510 @@
+(footprint "CONN-TH_P3.50_KF350-3.5-2P"
+	(version 20241209)
+	(generator "ai-eda-jlc-mcp")
+	(layer "F.Cu")
+	(descr "0.75 1 10A 18~24 1x2P 2 2P 3.5mm 300V Green Through Hole 插件,P=3.5mm Screw Terminal Blocks ROHS")
+	(tags "component")
+	(property "Reference" "REF**"
+		(at 0 -5.38 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KF350-3.5-2P"
+		(at 0 5.28 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "0.75 1 10A 18~24 1x2P 2 2P 3.5mm 300V Green Through Hole 插件,P=3.5mm Screw Terminal Blocks ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C474892"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "KEFA(科发)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Operating Temperature" "-40℃~+105℃"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of Positions or Pins" "1x2P"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Voltage Rating (Max)" "300V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of Rows" "1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Color" "Green"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Current Rating" "10A"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Wire Gauge - AWG" "18~24"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Wire Gauge - mm2" "0.75"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height Above Board" "8.8mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mounting Type" "Through Hole"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Screw Specification" "M2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of Pins" "2P"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Pitch" "3.5mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of PINs Per Row" "2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at -1.7499 0)
+		(size 2 2)
+		(layers "*.Cu" "*.Mask")
+		(drill 1)
+	)
+	(pad "2" thru_hole circle
+		(at 1.7499 0)
+		(size 2 2)
+		(layers "*.Cu" "*.Mask")
+		(drill 1)
+	)
+	(fp_line
+		(start 3.5002 -3.5)
+		(end 3.5002 3.4001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5 3.4001)
+		(end 3.5 3.4001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.6805 3.4002)
+		(end -2.6805 1.9107)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.6805 1.9107)
+		(end -2.2499 1.4801)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.2499 1.4801)
+		(end -1.2599 1.4801)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.2599 1.4801)
+		(end -0.8136 1.9264)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.8136 1.9264)
+		(end -0.8136 3.4002)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.8193 3.4001)
+		(end 0.8193 1.9107)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.8193 1.9107)
+		(end 1.2499 1.4801)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.2499 1.4801)
+		(end 2.2399 1.4801)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.2399 1.4801)
+		(end 2.6862 1.9264)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.6862 1.9264)
+		(end 2.6862 3.4001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5 -1.8687)
+		(end 3.5 -1.8687)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5 -3.5)
+		(end 3.5 -3.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5 -3.5)
+		(end -3.5 3.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5 3.4)
+		(end -3.9501 3.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.9501 3.4)
+		(end -3.9501 2.6)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.9501 2.6)
+		(end -3.5 2.6)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.5 -3.5)
+		(end 3.95 -3.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.95 -3.5)
+		(end 3.95 -2.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.95 -2.7)
+		(end 3.5 -2.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts (xy -2.8076 3.4) (xy -2.8076 1.9106) (xy -2.798 1.862) (xy -2.7704 1.8208) (xy -2.3398 1.3902) (xy -2.2986 1.3627) (xy -2.25 1.353) (xy -1.26 1.353) (xy -1.2114 1.3627) (xy -1.1702 1.3902) (xy -0.7239 1.8365) (xy -0.6964 1.8777) (xy -0.6867 1.9263) (xy -0.6867 3.4) (xy -0.6964 3.4486) (xy -0.7239 3.4898) (xy -0.7651 3.5174) (xy -0.8137 3.527) (xy -0.8623 3.5174) (xy -0.9035 3.4898) (xy -0.931 3.4486) (xy -0.9407 3.4) (xy -0.9407 1.9789) (xy -1.3126 1.607) (xy -2.1974 1.607) (xy -2.5536 1.9632) (xy -2.5536 3.4) (xy -2.5633 3.4486) (xy -2.5908 3.4898) (xy -2.632 3.5174) (xy -2.6806 3.527) (xy -2.7292 3.5174) (xy -2.7704 3.4898) (xy -2.7979 3.4486))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy 0.6923 3.4001) (xy 0.6923 1.9106) (xy 0.702 1.862) (xy 0.7295 1.8208) (xy 1.1601 1.3902) (xy 1.2013 1.3627) (xy 1.2499 1.353) (xy 2.2399 1.353) (xy 2.2885 1.3627) (xy 2.3297 1.3902) (xy 2.776 1.8365) (xy 2.8035 1.8777) (xy 2.8132 1.9263) (xy 2.8132 3.4001) (xy 2.8035 3.4487) (xy 2.776 3.4899) (xy 2.7348 3.5174) (xy 2.6862 3.5271) (xy 2.6376 3.5174) (xy 2.5964 3.4899) (xy 2.5689 3.4487) (xy 2.5592 3.4001) (xy 2.5592 1.9789) (xy 2.1873 1.607) (xy 1.3025 1.607) (xy 0.9463 1.9632) (xy 0.9463 3.4001) (xy 0.9366 3.4487) (xy 0.9091 3.4899) (xy 0.8679 3.5174) (xy 0.8193 3.5271) (xy 0.7707 3.5174) (xy 0.7295 3.4899) (xy 0.702 3.4487))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -3.5 3.273) (xy 3.5 3.273) (xy 3.5486 3.2827) (xy 3.5898 3.3102) (xy 3.6173 3.3514) (xy 3.627 3.4) (xy 3.6173 3.4486) (xy 3.5898 3.4898) (xy 3.5486 3.5174) (xy 3.5 3.527) (xy -3.5 3.527) (xy -3.5486 3.5174) (xy -3.5898 3.4898) (xy -3.6174 3.4486) (xy -3.627 3.4) (xy -3.6174 3.3514) (xy -3.5898 3.3102) (xy -3.5486 3.2827))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy 3.5 -3.373) (xy -3.5 -3.373) (xy -3.5486 -3.3827) (xy -3.5898 -3.4102) (xy -3.6174 -3.4514) (xy -3.627 -3.5) (xy -3.6174 -3.5486) (xy -3.5898 -3.5898) (xy -3.5486 -3.6174) (xy -3.5 -3.627) (xy 3.5 -3.627) (xy 3.5486 -3.6174) (xy 3.5898 -3.5898) (xy 3.6173 -3.5486) (xy 3.627 -3.5) (xy 3.6173 -3.4514) (xy 3.5898 -3.4102) (xy 3.5486 -3.3827))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy 3.627 -3.5) (xy 3.627 3.4) (xy 3.6174 3.4486) (xy 3.5898 3.4898) (xy 3.5486 3.5174) (xy 3.5 3.527) (xy 3.4514 3.5174) (xy 3.4102 3.4898) (xy 3.3827 3.4486) (xy 3.373 3.4) (xy 3.373 -3.5) (xy 3.3827 -3.5486) (xy 3.4102 -3.5898) (xy 3.4514 -3.6174) (xy 3.5 -3.627) (xy 3.5486 -3.6174) (xy 3.5898 -3.5898) (xy 3.6174 -3.5486))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -3.6271 3.4) (xy -3.6271 -3.5) (xy -3.6174 -3.5486) (xy -3.5899 -3.5898) (xy -3.5487 -3.6174) (xy -3.5001 -3.627) (xy -3.4515 -3.6174) (xy -3.4103 -3.5898) (xy -3.3827 -3.5486) (xy -3.3731 -3.5) (xy -3.3731 3.4) (xy -3.3827 3.4486) (xy -3.4103 3.4898) (xy -3.4515 3.5174) (xy -3.5001 3.527) (xy -3.5487 3.5174) (xy -3.5899 3.4898) (xy -3.6174 3.4486))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -4.33 -3.89)
+		(end 4.33 -3.89)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 4.33 -3.89)
+		(end 4.33 3.79)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 4.33 3.79)
+		(end -4.33 3.79)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -4.33 3.79)
+		(end -4.33 -3.89)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dmodels/JLC-MCP.3dshapes/KF350-3_5-2P.step"
+		(offset
+			(xyz 0 0.05 3.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

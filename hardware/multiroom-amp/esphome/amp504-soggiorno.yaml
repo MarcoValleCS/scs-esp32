@@ -1,0 +1,13 @@
+# Nodo AMP504 di una stanza. Per gli altri cinque copia questo file
+# (amp504-cucina.yaml, amp504-camera.yaml, ...) e cambia le tre righe sotto.
+substitutions:
+  nome: amp504-soggiorno
+  nome_amichevole: Soggiorno
+
+packages:
+  amp504: !include common/amp504_base.yaml
+
+api:
+  encryption:
+    # Una chiave diversa per ogni nodo (generala con il dashboard ESPHome).
+    key: !secret amp504_soggiorno_api_key

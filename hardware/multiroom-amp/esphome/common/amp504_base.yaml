@@ -1,0 +1,210 @@
+# ---------------------------------------------------------------------------
+# AMP504 - nodo multiroom (XIAO ESP32-S3 + PCM5102A + TPA3118D2, 24 V)
+# Parte comune a tutti i nodi. Ogni stanza ha un file corto che la include
+# (vedi ../amp504-soggiorno.yaml) e imposta solo nome e chiave API.
+#
+# Mappa dei pin (scheda AMP504, vedi ../../README.md):
+#   D2  GPIO3   XSMT   PCM5102A, alto = DAC attivo        (R5 10k verso GND)
+#   D3  GPIO4   LRCK   I2S
+#   D4  GPIO5   MUTE   TPA3118, alto = muto               (R15 100k verso GND)
+#   D7  GPIO44  SDZ    TPA3118, alto = acceso             (R13 4,7k verso GND)
+#   D8  GPIO7   FAULTZ TPA3118, basso = guasto (open drain, pull-up interno)
+#   D9  GPIO8   BCK    I2S
+#   D10 GPIO9   DIN    I2S
+# GPIO44 e' l'RX della UART0: il logger usa quindi la USB (USB_SERIAL_JTAG).
+# ---------------------------------------------------------------------------
+
+substitutions:
+  # Quanto resta acceso il finale dopo una pausa (poi SDZ basso, ~36 mA in meno).
+  spegnimento_ampli: 60s
+
+esphome:
+  name: ${nome}
+  friendly_name: ${nome_amichevole}
+  min_version: 2026.11.0
+
+esp32:
+  board: seeed_xiao_esp32s3
+  variant: esp32s3
+  flash_size: 8MB
+  framework:
+    type: esp-idf
+
+psram:
+  mode: octal
+  speed: 80MHz
+
+logger:
+  hardware_uart: USB_SERIAL_JTAG
+
+api:
+
+ota:
+  - platform: esphome
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  # Lo streaming audio soffre il risparmio energetico del Wi-Fi.
+  power_save_mode: none
+  ap:
+    password: !secret ap_password
+
+captive_portal:
+
+# --- Audio ------------------------------------------------------------------
+
+# Sendspin: Music Assistant (2.11.0b4 o piu' recente) trova il nodo via mDNS.
+sendspin:
+
+media_source:
+  - platform: sendspin
+    id: sorgente_sendspin
+
+i2s_audio:
+  - id: bus_i2s
+    i2s_lrclk_pin: GPIO4
+    i2s_bclk_pin: GPIO8
+
+speaker:
+  - platform: i2s_audio
+    id: altoparlante
+    i2s_audio_id: bus_i2s
+    dac_type: external
+    i2s_dout_pin: GPIO9
+    # mono = stessi campioni su L e R: la rete di resistenze della scheda
+    # li somma (guadagno 0,433) e il finale arriva al massimo a ~3,75 W.
+    channel: mono
+    sample_rate: 48000
+    bits_per_sample: 32bit
+    # Il bus I2S resta allocato tra un brano e l'altro: il PCM5102A non
+    # perde l'aggancio del PLL e non fa "toc" a ogni ripartenza.
+    keep_alive: true
+
+media_player:
+  - platform: speaker_source
+    id: lettore
+    name: None
+    volume_initial: 30%
+    media_pipeline:
+      speaker: altoparlante
+      num_channels: 1
+      sources:
+        - sorgente_sendspin
+    on_play:
+      - script.execute: ampli_acceso
+    on_pause:
+      - script.execute: ampli_spento
+    on_idle:
+      - script.execute: ampli_spento
+
+# --- Controllo del finale -----------------------------------------------------
+
+switch:
+  - platform: gpio
+    id: dac_xsmt
+    pin:
+      number: GPIO3
+      # GPIO3 e' un pin di strapping (sorgente JTAG): la R5 verso GND lo tiene
+      # al livello di default, quindi l'avviso non riguarda questa scheda.
+      ignore_strapping_warning: true
+    restore_mode: ALWAYS_OFF
+  - platform: gpio
+    id: ampli_sdz
+    pin: GPIO44
+    restore_mode: ALWAYS_OFF
+  - platform: gpio
+    id: ampli_mute
+    pin: GPIO5
+    restore_mode: ALWAYS_ON
+
+globals:
+  - id: tentativi_guasto
+    type: int
+    initial_value: '0'
+
+script:
+  # Accensione: finale acceso da muto, poi via il muto e infine il DAC.
+  - id: ampli_acceso
+    mode: restart
+    then:
+      - script.stop: ampli_spento
+      # Dopo il boot i condensatori d'ingresso (1 uF su 60 k) devono caricarsi.
+      - wait_until:
+          condition:
+            lambda: 'return millis() > 1000;'
+      - if:
+          condition:
+            switch.is_off: ampli_sdz
+          then:
+            - switch.turn_on: ampli_mute
+            - switch.turn_on: ampli_sdz
+            - delay: 150ms
+      - switch.turn_off: ampli_mute
+      - switch.turn_on: dac_xsmt
+
+  # Pausa o fine: DAC in soft-mute, finale muto subito, spento dopo un po'.
+  - id: ampli_spento
+    mode: restart
+    then:
+      - lambda: 'id(tentativi_guasto) = 0;'
+      - switch.turn_off: dac_xsmt
+      - delay: 20ms
+      - switch.turn_on: ampli_mute
+      - delay: ${spegnimento_ampli}
+      - switch.turn_off: ampli_sdz
+
+  # FAULTZ: sovracorrente e DC restano bloccati finche' SDZ non torna basso.
+  # Fino a 3 tentativi di riaccensione, poi resta spento fino al prossimo play.
+  - id: ampli_guasto
+    mode: single
+    then:
+      - switch.turn_off: dac_xsmt
+      - switch.turn_on: ampli_mute
+      - switch.turn_off: ampli_sdz
+      - lambda: 'id(tentativi_guasto) += 1;'
+      - delay: 2s
+      - if:
+          condition:
+            and:
+              - media_player.is_playing: lettore
+              - lambda: 'return id(tentativi_guasto) <= 3;'
+          then:
+            - script.execute: ampli_acceso
+
+binary_sensor:
+  - platform: gpio
+    id: ampli_faultz
+    name: "Guasto amplificatore"
+    device_class: problem
+    entity_category: diagnostic
+    pin:
+      number: GPIO7
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    filters:
+      - delayed_on: 20ms
+    on_press:
+      - if:
+          condition:
+            switch.is_on: ampli_sdz
+          then:
+            - logger.log:
+                level: WARN
+                format: "TPA3118: FAULTZ basso (sovracorrente, DC o temperatura), spengo il finale"
+            - script.execute: ampli_guasto
+  - platform: template
+    name: "Amplificatore acceso"
+    entity_category: diagnostic
+    lambda: 'return id(ampli_sdz).state;'
+
+sensor:
+  - platform: internal_temperature
+    name: "Temperatura ESP32"
+    entity_category: diagnostic
+  - platform: wifi_signal
+    name: "Segnale Wi-Fi"
+    entity_category: diagnostic
+    update_interval: 60s

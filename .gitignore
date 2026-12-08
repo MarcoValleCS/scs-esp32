@@ -1,0 +1,42 @@
+# PlatformIO / build
+.pio/
+.vscode/
+build/
+.cache/
+.compile_commands.json
+compile_commands.json
+*.elf
+*.bin
+*.map
+*.hex
+*.uf2
+
+# ESPHome / Zephyr
+.esphome/
+sdkconfig
+sdkconfig.old
+twister-out/
+
+# Python
+__pycache__/
+*.FCBak
+*.FCStd1
+*.pyc
+.venv/
+venv/
+
+# Log e file temporanei
+*.log
+*.tmp
+*.bak
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurazioni personali (password WiFi/MQTT): non vanno mai nel repository
+secrets.h
+secrets.yaml
+*.env
