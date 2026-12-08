@@ -1,4 +1,4 @@
-# 12 — Uso con Seeed XIAO ESP32S3
+# 11 — Uso con Seeed XIAO ESP32S3
 
 La XIAO ESP32S3 (21 × 17,8 mm) sostituisce la KinCony KC868-A6: al front-end SCS-FE1 v3 servono
 solo 3 GPIO, 3V3 e GND. Firmware ≥ **0.17.0** (profilo 3).

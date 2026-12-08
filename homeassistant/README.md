@@ -2,7 +2,7 @@
 
 Il firmware pubblica i dispositivi con **MQTT discovery**: in Home Assistant compaiono da soli dopo
 aver configurato il broker. La guida completa è in
-[`docs/04-home-assistant.md`](../docs/04-home-assistant.md).
+[`docs/04-home-assistant-scs.md`](../docs/04-home-assistant-scs.md).
 
 [`esempi_home_assistant.yaml`](esempi_home_assistant.yaml) contiene esempi di:
 

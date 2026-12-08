@@ -1,6 +1,6 @@
 # BOM — Lista completa dell'hardware necessario
 
-Progetto **SCS-ESP32** (controllo luci/utenze su BUS SCS BTicino con una KinCony KC868-A6 o una Seeed XIAO ESP32S3, senza gateway; per la XIAO vedi `docs/12-xiao-esp32s3.md`).
+Progetto **SCS-ESP32** (controllo luci/utenze su BUS SCS BTicino con una KinCony KC868-A6 o una Seeed XIAO ESP32S3, senza gateway; per la XIAO vedi `docs/11-xiao-esp32s3.md`).
 
 > ✅ **Versione attuale: PCB SCS-FE1 v3. I 36 SMD sono montati da JLCPCB; i 3 connettori THT
 > li monta JLCPCB (strada B) oppure li saldi tu (strada A, più economica).**

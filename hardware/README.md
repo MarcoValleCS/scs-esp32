@@ -28,8 +28,8 @@ KC868-A6). Tutti i dettagli elettrici e la taratura sono in
 |---|---|
 | ![PCB SCS-FE1 v3 reale](pcb/foto_scs-fe1_v3.jpg) | ![PCB con i fili di J2](pcb/foto_scs-fe1_v3_collegata.jpg) |
 
-Altre foto dell'installazione: [`docs/12`](../docs/12-xiao-esp32s3.md),
-[`docs/10`](../docs/10-alexa.md) e [`docs/04`](../docs/04-home-assistant.md).
+Altre foto dell'installazione: [`docs/11`](../docs/11-xiao-esp32s3.md),
+[`docs/10`](../docs/10-alexa.md) e [`docs/04-home-assistant-scs.md`](../docs/04-home-assistant-scs.md).
 
 ## Come ordinarla
 
@@ -61,4 +61,4 @@ Per la scatola: `python hardware/enclosure/gen_enclosure.py`.
 
 La PCB v3 è **prodotta e provata** su un impianto reale del 2003 con KinCony KC868-A6 e Seeed XIAO
 ESP32S3. La scatola DIN è disegnata e verificata al calcolo, ma **non ancora stampata**. Dettagli e
-date: [`docs/13-prove-effettuate.md`](../docs/13-prove-effettuate.md).
+date: [`docs/12-prove-effettuate.md`](../docs/12-prove-effettuate.md).

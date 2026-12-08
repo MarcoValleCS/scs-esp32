@@ -7,7 +7,7 @@
 [![Documentazione: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-lightgrey.svg)](docs/LICENSE.md)
 [![Firmware 0.17.5](https://img.shields.io/badge/firmware-0.17.5-success.svg)](CHANGELOG.md)
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP32-orange.svg)](firmware/platformio.ini)
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-MQTT-41BDF5.svg)](docs/04-home-assistant.md)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-MQTT-41BDF5.svg)](docs/04-home-assistant-scs.md)
 [![PCB SCS-FE1 v3](https://img.shields.io/badge/PCB-SCS--FE1%20v3-red.svg)](hardware/pcb/)
 [![CI](https://github.com/MarcoValleCS/scs-esp32/actions/workflows/ci.yml/badge.svg)](https://github.com/MarcoValleCS/scs-esp32/actions/workflows/ci.yml)
 
@@ -46,7 +46,7 @@ Le luci compaiono in **Home Assistant** (MQTT) e in **Alexa** (bridge Hue emulat
 ## Stato: cosa è provato
 
 Provato su **un impianto reale** del 2003 (E46ADCN, F421 + 3 F412, ~30 pulsanti, 26 indirizzi).
-Dettagli, misure e date in [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md).
+Dettagli, misure e date in [`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md).
 
 | Scheda ESP32 | Profilo | Con la PCB v3 | Stato |
 |---|---|---|---|
@@ -122,7 +122,7 @@ trasmissione e guasti; `gen_schematic.py` disegna lo schema e lo confronta con l
 | 5 | GND | GND | GND |
 
 J1 va ai due fili del bus (polarità indifferente). Guide: [`docs/06`](docs/06-kincony-kc868a6.md) (A6),
-[`docs/12`](docs/12-xiao-esp32s3.md) (XIAO).
+[`docs/11`](docs/11-xiao-esp32s3.md) (XIAO).
 
 ### Alimentazione
 
@@ -133,7 +133,7 @@ e il WiFi chiede più corrente di quella prevista per un dispositivo di bus. Si 
 - KC868-A6: il suo alimentatore a **12 V**.
 
 La PCB prende il 3,3 V dall'ESP32 (~5 mA) e dal bus solo 0,3 mA. Alternative senza 230 V, non provate:
-`docs/12` §5.
+`docs/11` §5.
 
 ## Quick start
 
@@ -165,17 +165,16 @@ Procedura completa e problemi frequenti: [`docs/03-messa-in-servizio.md`](docs/0
 | [`docs/01-hardware.md`](docs/01-hardware.md) | schema del front-end, funzionamento, taratura della soglia |
 | [`docs/02-protocollo-scs.md`](docs/02-protocollo-scs.md) | il protocollo SCS: trame, comandi, indirizzi, controllo carichi |
 | [`docs/03-messa-in-servizio.md`](docs/03-messa-in-servizio.md) | collaudo passo passo e censimento dei dispositivi |
-| [`docs/04-home-assistant.md`](docs/04-home-assistant.md) | MQTT, discovery, REST, comandi seriali, automazioni |
+| [`docs/04-home-assistant-scs.md`](docs/04-home-assistant-scs.md) | configurazione delle luci SCS in Home Assistant: MQTT, discovery, REST, comandi seriali, automazioni |
 | [`docs/05-kincony-kc868a4.md`](docs/05-kincony-kc868a4.md) | KinCony KC868-A4 (non provata) e il caso F421/F412 |
 | [`docs/06-kincony-kc868a6.md`](docs/06-kincony-kc868a6.md) | KinCony KC868-A6 |
 | [`docs/07-revisione-finale.md`](docs/07-revisione-finale.md) | revisione di progetto (margini, pin della A6) |
 | [`docs/08-bluetooth-android.md`](docs/08-bluetooth-android.md) | luci dal telefono via Bluetooth (non provato) |
 | [`docs/09-verifica-completa.md`](docs/09-verifica-completa.md) | verifiche di novembre 2026: difetti della v2 e correzioni |
 | [`docs/10-alexa.md`](docs/10-alexa.md) | Alexa con il bridge Hue emulato |
-| [`docs/11-home-assistant-su-portatile.md`](docs/11-home-assistant-su-portatile.md) | Home Assistant OS su un vecchio portatile |
-| [`docs/12-xiao-esp32s3.md`](docs/12-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pin, firmware, alimentazione, guida DIN |
-| [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) | prove sull'impianto, misure, schede provate |
-| [`docs/14-pubblicazione-github.md`](docs/14-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
+| [`docs/11-xiao-esp32s3.md`](docs/11-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pin, firmware, alimentazione, guida DIN |
+| [`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md) | prove sull'impianto, misure, schede provate |
+| [`docs/13-pubblicazione-github.md`](docs/13-pubblicazione-github.md) | come pubblicare e mantenere il repository su GitHub |
 | [`CHANGELOG.md`](CHANGELOG.md) | versioni del firmware e dell'hardware |
 
 ## Struttura del repository
@@ -185,7 +184,7 @@ scs-esp32/
 ├─ README.md · README.en.md · CHANGELOG.md · NOTICE.md (licenze, crediti, marchi) · LICENSE (MIT)
 ├─ CONTRIBUTING.md · SECURITY.md · CODE_OF_CONDUCT.md · ROADMAP.md
 ├─ .github/                      ← CI (GitHub Actions), template issue e pull request
-├─ docs/                         ← documentazione (01–14 + indice), licenza CC BY 4.0
+├─ docs/                         ← documentazione (01–13 + indice), licenza CC BY 4.0
 ├─ firmware/                     ← PlatformIO
 │  ├─ README.md                  ← come compilare e caricare
 │  ├─ platformio.ini             ← ambienti esp32dev (A6, A4, DevKit) e xiao_esp32s3

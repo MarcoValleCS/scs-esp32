@@ -1,7 +1,7 @@
 # Roadmap
 
 Stato al 8 dicembre 2026. Le voci sono ricavate da
-[`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) §5: quello che non è segnato come provato
+[`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md) §5: quello che non è segnato come provato
 lì va considerato **progettato ma non provato**.
 
 ## Firmware
@@ -16,7 +16,7 @@ lì va considerato **progettato ma non provato**.
 ## Hardware
 
 - [ ] Stampare e provare la scatola DIN da 1 modulo (`hardware/enclosure/`)
-- [ ] Provare l'alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN (`docs/12` §5)
+- [ ] Provare l'alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN (`docs/11` §5)
 - [ ] Provare il ponticello J3 "TX+" (carico 50 Ω) su un impianto con bus più "duro"
 - [ ] Misurare il comportamento su impianti diversi dal 2003 di prova (livelli, soglia, disturbi)
 

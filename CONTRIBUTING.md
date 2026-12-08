@@ -6,7 +6,7 @@ impianti, le segnalazioni dei problemi e le correzioni sono la parte più utile.
 ## Prima di aprire una issue
 
 1. Leggi [`docs/03-messa-in-servizio.md`](docs/03-messa-in-servizio.md) e
-   [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md): molte domande trovano già risposta lì.
+   [`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md): molte domande trovano già risposta lì.
 2. Cerca tra le issue e le discussioni già aperte.
 3. Se il problema riguarda la sicurezza, **non aprire una issue pubblica**: leggi
    [`SECURITY.md`](SECURITY.md).
@@ -37,7 +37,7 @@ Apri una issue con il template **Bug firmware** o **Problema hardware**. Servono
   ```
 
 - Se tocchi l'hardware, rigenera Gerber/BOM/CPL e rilancia i controlli indicati in
-  [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) §6. Non modificare a mano i file
+  [`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md) §6. Non modificare a mano i file
   generati: la fonte sono gli script Python.
 - Mantieni lo stile del codice: commenti in italiano, indentazione a 2 spazi per C/C++, nessuna
   credenziale nei file versionati.

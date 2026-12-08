@@ -43,7 +43,7 @@ save
 
 `help` elenca tutti i comandi. La procedura completa è in
 [`docs/03-messa-in-servizio.md`](../docs/03-messa-in-servizio.md); i comandi e i topic MQTT in
-[`docs/04-home-assistant.md`](../docs/04-home-assistant.md).
+[`docs/04-home-assistant-scs.md`](../docs/04-home-assistant-scs.md).
 
 ## Arduino IDE
 

@@ -1,7 +1,7 @@
 # SCS-FE1 v3 — scheda front-end BUS SCS: come ordinarla su JLCPCB
 
 > ✅ **Provata e funzionante** (dal 25/11/2026) con KinCony KC868-A6 e Seeed XIAO ESP32S3: vedi
-> `docs/13-prove-effettuate.md`. Schema elettrico: `schema_scs-fe1_v3.pdf` / `.svg` / `.png`
+> `docs/12-prove-effettuate.md`. Schema elettrico: `schema_scs-fe1_v3.pdf` / `.svg` / `.png`
 > (generato da `gen_schematic.py`, controllato contro la netlist di `gen_board.py`).
 
 > **v3 (3 novembre 2026, file riallineati il 5 novembre 2026) — sostituisce la v2, che NON funziona.**
@@ -259,7 +259,7 @@ invaderebbe il campionamento del bit successivo.
 ## 7. Avvertenze
 
 - **Provata**: prodotta da JLCPCB e in funzione dal 25/11/2026 su un impianto reale, con la KinCony
-  KC868-A6 e poi con la Seeed XIAO ESP32S3 (`docs/13-prove-effettuate.md`). Su quell'impianto i bit "0"
+  KC868-A6 e poi con la Seeed XIAO ESP32S3 (`docs/12-prove-effettuate.md`). Su quell'impianto i bit "0"
   scendono di soli ~2 V e la soglia giusta è `thr 74`: i livelli del tuo impianto si regolano con
   `thr auto` / `thr` (vedi §6).
 - Richiede il **firmware ≥ 0.11.0** (trasmissione a impulsi). Con un firmware precedente la v3 non

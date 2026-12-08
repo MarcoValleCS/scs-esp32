@@ -7,7 +7,7 @@
 [![Documentation: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-lightgrey.svg)](docs/LICENSE.md)
 [![Firmware 0.17.5](https://img.shields.io/badge/firmware-0.17.5-success.svg)](CHANGELOG.md)
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP32-orange.svg)](firmware/platformio.ini)
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-MQTT-41BDF5.svg)](docs/04-home-assistant.md)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-MQTT-41BDF5.svg)](docs/04-home-assistant-scs.md)
 [![PCB SCS-FE1 v3](https://img.shields.io/badge/PCB-SCS--FE1%20v3-red.svg)](hardware/pcb/)
 [![CI](https://github.com/MarcoValleCS/scs-esp32/actions/workflows/ci.yml/badge.svg)](https://github.com/MarcoValleCS/scs-esp32/actions/workflows/ci.yml)
 
@@ -43,7 +43,7 @@ Assistant** (MQTT) and in **Alexa** (local Hue bridge emulation).
 
 Tested on a **real 2003 installation** (E46ADCN, F421 + 3 F412 actuators, ~30 wall buttons, 26
 addresses). Details, measurements and dates:
-[`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md).
+[`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md).
 
 | ESP32 board | Firmware profile | With PCB v3 | Status |
 |---|---|---|---|
@@ -112,7 +112,7 @@ transmit and faults; `gen_schematic.py` draws the schematic and checks it agains
 | 5 | GND | GND | GND |
 
 J1 goes to the two bus wires (polarity does not matter). Guides: [`docs/06`](docs/06-kincony-kc868a6.md)
-(A6), [`docs/12`](docs/12-xiao-esp32s3.md) (XIAO).
+(A6), [`docs/11`](docs/11-xiao-esp32s3.md) (XIAO).
 
 ### Power
 
@@ -123,7 +123,7 @@ draws more current than a bus device is allowed to. Use:
 - KC868-A6: its **12 V** supply.
 
 The PCB takes 3.3 V from the ESP32 (~5 mA) and only 0.3 mA from the bus. Alternatives without 230 V,
-not tested: `docs/12` §5.
+not tested: `docs/11` §5.
 
 ## Quick start
 
@@ -158,15 +158,15 @@ The detailed documentation is in Italian. Start from [`docs/README.md`](docs/REA
 | [`docs/01-hardware.md`](docs/01-hardware.md) | front-end schematic, operation, threshold tuning |
 | [`docs/02-protocollo-scs.md`](docs/02-protocollo-scs.md) | SCS protocol: frames, commands, addresses, load control |
 | [`docs/03-messa-in-servizio.md`](docs/03-messa-in-servizio.md) | step-by-step commissioning and device inventory |
-| [`docs/04-home-assistant.md`](docs/04-home-assistant.md) | MQTT, discovery, REST, serial commands, automations |
+| [`docs/04-home-assistant-scs.md`](docs/04-home-assistant-scs.md) | SCS lights configuration in Home Assistant: MQTT, discovery, REST, serial commands, automations |
 | [`docs/05-kincony-kc868a4.md`](docs/05-kincony-kc868a4.md) | KinCony KC868-A4 (not tested) and the F421/F412 case |
 | [`docs/06-kincony-kc868a6.md`](docs/06-kincony-kc868a6.md) | KinCony KC868-A6 |
 | [`docs/07-revisione-finale.md`](docs/07-revisione-finale.md) | design review (margins, A6 pins) |
 | [`docs/08-bluetooth-android.md`](docs/08-bluetooth-android.md) | lights from an Android phone via Bluetooth (not tested) |
 | [`docs/10-alexa.md`](docs/10-alexa.md) | Alexa with the emulated Hue bridge |
-| [`docs/12-xiao-esp32s3.md`](docs/12-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pins, firmware, power, DIN enclosure |
-| [`docs/13-prove-effettuate.md`](docs/13-prove-effettuate.md) | tests on the installation, measurements, boards |
-| [`docs/14-pubblicazione-github.md`](docs/14-pubblicazione-github.md) | how to publish and maintain the GitHub repository |
+| [`docs/11-xiao-esp32s3.md`](docs/11-xiao-esp32s3.md) | Seeed XIAO ESP32S3: pins, firmware, power, DIN enclosure |
+| [`docs/12-prove-effettuate.md`](docs/12-prove-effettuate.md) | tests on the installation, measurements, boards |
+| [`docs/13-pubblicazione-github.md`](docs/13-pubblicazione-github.md) | how to publish and maintain the GitHub repository |
 | [`CHANGELOG.md`](CHANGELOG.md) | firmware and hardware versions |
 
 ## Repository layout
@@ -176,7 +176,7 @@ scs-esp32/
 ├─ README.md · README.en.md · CHANGELOG.md · NOTICE.md · LICENSE (MIT)
 ├─ CONTRIBUTING.md · SECURITY.md · CODE_OF_CONDUCT.md · ROADMAP.md
 ├─ .github/                      ← CI, issue and pull-request templates
-├─ docs/                         ← documentation (01–14 + index), CC BY 4.0
+├─ docs/                         ← documentation (01–13 + index), CC BY 4.0
 ├─ firmware/                     ← PlatformIO
 │  ├─ platformio.ini             ← esp32dev (A6, A4, DevKit) and xiao_esp32s3 environments
 │  ├─ include/config.h           ← board profiles, defaults, Bluetooth

@@ -36,7 +36,7 @@ Questa cartella contiene lo sketch già pronto per l'Arduino IDE.
    Strumenti > Monitor Seriale, velocità 115200.
    Comandi utili:  help | stat | mon on | send 2 5 on | pins 32 33 | thr 70
 
-SEEED XIAO ESP32S3 (al posto della A6, vedi docs/12-xiao-esp32s3.md):
+SEEED XIAO ESP32S3 (al posto della A6, vedi docs/11-xiao-esp32s3.md):
    Strumenti > Board > esp32 > "XIAO_ESP32S3"
    USB CDC On Boot = Enabled, Partition Scheme = "Default with spiffs
    (3MB APP/1.5MB SPIFFS)" (sono gia' i default). Porta: la COM della XIAO.

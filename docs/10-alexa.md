@@ -65,7 +65,7 @@ per ogni luce.
 | l'Echo legge tutte le luci ma ne aggiunge **una sola** | firmware < 0.15.3: tutte le luci avevano lo stesso "indirizzo di lampadina" nel `uniqueid` e Alexa le considerava una lampadina sola | aggiorna; nell'app Alexa elimina la luce già trovata e rifai il rilevamento |
 | le luci già note funzionano, ma un nuovo rilevamento non trova nulla e **"risposte SSDP" resta fermo** | firmware < 0.16.1: un annuncio di rete oltre 599 byte bloccava per sempre la presa SSDP (caso reale del 2/12/2026) | aggiorna alla 0.16.1; nel frattempo togli e ridai alimentazione alla scheda e fai subito il rilevamento |
 | nessuna richiesta da nessuno | scheda non in rete | `stat` → deve esserci `ip=` e `collegato` |
-| Echo molto vecchio (1ª generazione) | non usa i bridge Hue locali | Home Assistant Cloud (`docs/04`) |
+| Echo molto vecchio (1ª generazione) | non usa i bridge Hue locali | Home Assistant Cloud (`docs/04-home-assistant-scs.md`) |
 
 Altro controllo dal PC: `http://<ip-scheda>/description.xml` deve mostrare "SCS Bridge", e
 `http://<ip-scheda>/api/x/lights` l'elenco delle luci in JSON.

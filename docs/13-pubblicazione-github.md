@@ -1,4 +1,4 @@
-# 14 — Pubblicare e mantenere il repository su GitHub
+# 13 — Pubblicare e mantenere il repository su GitHub
 
 Questa guida è per chi mantiene il progetto o vuole pubblicarne un fork. Il repository è già
 predisposto: README italiano e inglese, licenze, documentazione, CI, template per issue e pull
@@ -159,7 +159,7 @@ scs-esp32-0.17.5-xiao_esp32s3.bin
 ### Dopo una modifica all'hardware
 
 Rigenera i file e rilancia i controlli elencati in
-[`13-prove-effettuate.md`](13-prove-effettuate.md) §6. Non modificare a mano Gerber, BOM o CPL.
+[`12-prove-effettuate.md`](12-prove-effettuate.md) §6. Non modificare a mano Gerber, BOM o CPL.
 
 ### Dopo una modifica al firmware
 
@@ -173,7 +173,7 @@ pio run -e xiao_esp32s3
 
 ### Cosa aggiornare quando fai una prova nuova
 
-Aggiungi la riga in [`13-prove-effettuate.md`](13-prove-effettuate.md) con data, scheda, firmware,
+Aggiungi la riga in [`12-prove-effettuate.md`](12-prove-effettuate.md) con data, scheda, firmware,
 esito e, se serve, le misure. La sezione "Non ancora provato" va spuntata solo quando la prova è
 stata fatta davvero.
 

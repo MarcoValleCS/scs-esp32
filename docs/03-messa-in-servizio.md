@@ -96,7 +96,7 @@ modificare `config.h`.
 4. Quando hai finito, se vuoi un elenco "chiuso": `learn off` (si riattiva con `learn on`).
 
 L'elenco è salvato nella memoria della scheda e sopravvive a riavvii e aggiornamenti del firmware.
-Home Assistant riceve ogni dispositivo appena viene imparato (`docs/04` §2).
+Home Assistant riceve ogni dispositivo appena viene imparato (`docs/04-home-assistant-scs.md` §2).
 
 Attenzione:
 
@@ -167,7 +167,7 @@ Attenzione:
    (oppure imposta i default in `config.h`).
 2. Verifica: `http://<ip-esp32>/` mostra la pagina di comando; il broker MQTT riceve `scs/scscasa/online`.
 3. Home Assistant: con `MQTT_DISCOVERY 1` i dispositivi imparati (Fase 3) e quelli di `DEVICES[]`
-   compaiono da soli in **Impostazioni → Dispositivi → MQTT**. Dettagli e alternativa manuale: `docs/04-home-assistant.md`.
+   compaiono da soli in **Impostazioni → Dispositivi → MQTT**. Dettagli e alternativa manuale: `docs/04-home-assistant-scs.md`.
 
 ## Fase 7 — Troubleshooting rapido
 

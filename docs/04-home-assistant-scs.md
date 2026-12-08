@@ -1,4 +1,4 @@
-# 04 — Integrazione: MQTT, REST e Home Assistant
+# 04 — Configurazione SCS in Home Assistant
 
 ## 1. Topic MQTT
 

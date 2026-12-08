@@ -40,13 +40,13 @@ con spina a 90°. La presa è modellata con la sporgenza reale di **1,80 ± 0,10
 - **J2**: i cavetti dupont non ci stanno (troppo alti per un modulo). Salda 5 fili direttamente sui pin di J2.
   Il ponticello su J3 invece ci sta.
 - **XIAO**: meglio senza pin, con i fili saldati sulle piazzole. Se ha già i pin, tagliali a ~1,5 mm sotto la
-  plastica e salda i fili sui monconi. Collegamenti come in `docs/12-xiao-esp32s3.md` §1
+  plastica e salda i fili sui monconi. Collegamenti come in `docs/11-xiao-esp32s3.md` §1
   (D0→J2.1, 3V3→J2.2, D1→J2.3, D3→J2.4, GND→J2.5), fili di ~5 cm. La culla è dimensionata sull'ingombro
   ufficiale della XIAO: scheda **1,25 mm**, altezza totale **5,0 ± 0,20 mm**, presa USB-C mid-mount che
   sporge **1,80 ± 0,10 mm**. I due bordi lunghi hanno 1,9 mm davanti e 2,1 mm dietro di scarico per lo stagno.
 - **Antenna**: il connettore dell'antenna sulla XIAO resta in alto. Attacca l'antenna adesiva dentro il
   frontale, sulla parete davanti: è la parte che esce dal coperchio del quadro, quindi riceve meglio.
-  Tienila lontana dalla PCB. Il quadro dev'essere di plastica (vedi `docs/12` §4).
+  Tienila lontana dalla PCB. Il quadro dev'essere di plastica (vedi `docs/11` §4).
 - Il LED della XIAO non si vede da fuori: lo stato si legge da Home Assistant o dalla pagina `/hue`.
 
 ## Montaggio

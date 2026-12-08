@@ -1,4 +1,4 @@
-# 13 — Prove effettuate e schede provate
+# 12 — Prove effettuate e schede provate
 
 Qui c'è cosa è stato provato davvero, su quale impianto, con quale scheda e quale firmware.
 Tutto il resto del repository va considerato **progettato ma non provato**, finché non compare qui.
@@ -81,7 +81,7 @@ Il 5/12/2026 la XIAO ha trovato lo stesso risultato da sola: riposo ~27,3 V, sog
 | Cosa | Stato |
 |---|---|
 | Scatola DIN stampata (`hardware/enclosure/`) | ⚪ disegnata e controllata dallo script, non ancora stampata; accoppiamento XIAO verificato il 7/12/2026 con le quote ufficiali |
-| Alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN | ⚪ solo ipotesi (`docs/12` §5) |
+| Alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN | ⚪ solo ipotesi (`docs/11` §5) |
 | Comandi ai F412 del controllo carichi | ⚪ di solito non hanno A/PL (`docs/02` §7) |
 | Ponticello J3 "TX+" chiuso (carico 50 Ω) | ⚪ non è servito: con 100 Ω la trasmissione funziona |
 | Bluetooth verso il telefono (app Android, `docs/08`) | ⚪ compilato, mai provato con un telefono |

@@ -14,7 +14,7 @@
 //   0 = ESP32 generico (DevKitC / WROOM)
 //   1 = KinCony KC868-A4   (vedi docs/05-kincony-kc868a4.md)
 //   2 = KinCony KC868-A6 v1.4SP (vedi docs/06-kincony-kc868a6.md)
-//   3 = Seeed XIAO ESP32S3 (vedi docs/12-xiao-esp32s3.md)
+//   3 = Seeed XIAO ESP32S3 (vedi docs/11-xiao-esp32s3.md)
 //  Scelto da solo: compilando per la scheda "XIAO_ESP32S3" si usa il 3,
 //  altrimenti il 2 (A6). Per forzarne un altro: -DBOARD_PROFILE=n o un #define qui.
 // ===========================================================================
