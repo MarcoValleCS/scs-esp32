@@ -56,7 +56,7 @@ addresses). Details, measurements and dates:
 |---|---|
 | **PCB SCS-FE1 v3** | ✅ works (made by JLCPCB); threshold `thr 74` on the test installation |
 | PCB SCS-FE1 v2, v1 breadboard front-end | ❌ do not use (`docs/09`) |
-| 1-module DIN enclosure (PCB v3 + XIAO) | ⚪ designed, not printed yet |
+| 1-module DIN enclosure (PCB v3 + XIAO) | ✅ printed and tested on 12/12/2026 (thanks to Marco Capitanio "Cap") |
 | Bluetooth to phone | ⚪ compiles, not tested |
 | F412 load-control commands | ⚪ usually no A/PL address (`docs/02` §7) |
 
@@ -89,13 +89,19 @@ JLCPCB.
 | How to order it | [`hardware/pcb/README_JLCPCB.md`](hardware/pcb/README_JLCPCB.md) (Gerber in `SCS-FE1_jlcpcb_gerbers.zip`, BOM and CPL) |
 | Circuit description and tuning | [`docs/01-hardware.md`](docs/01-hardware.md) §0 |
 | Bill of materials | [`hardware/BOM.md`](hardware/BOM.md) |
-| Printable DIN enclosure (1 module, PCB + XIAO) | [`hardware/enclosure/`](hardware/enclosure/README.md) |
+| 3D-printed DIN enclosure (1 module, PCB + XIAO) | [`hardware/enclosure/`](hardware/enclosure/README.md) |
 
 ![SCS-FE1 v3 schematic](hardware/pcb/schema_scs-fe1_v3.png)
 
 | Assembled SCS-FE1 v3 (JLCPCB) | XIAO ESP32S3 with external antenna |
 |---|---|
 | ![Assembled SCS-FE1 v3](hardware/pcb/foto_scs-fe1_v3.jpg) | ![XIAO ESP32S3 with antenna](docs/img/xiao_esp32s3_antenna.jpg) |
+
+| Printed DIN enclosure, closed | Inside: PCB v3 and XIAO |
+|---|---|
+| ![Printed DIN enclosure](hardware/enclosure/foto_chiusa.jpg) | ![Enclosure with PCB and XIAO](hardware/enclosure/foto_aperta.jpg) |
+
+More photos: [`hardware/enclosure/README.md`](hardware/enclosure/README.md).
 
 The board is described by Python scripts: `gen_board.py` generates Gerber, BOM and CPL;
 `verifica_gerber.py` rebuilds the circuit from the Gerbers; `simula_frontend.py` simulates receive,
@@ -202,6 +208,11 @@ separate network. Security model, recommendations and how to report a problem:
 Bug reports, measurements from other installations and pull requests are welcome. Read
 [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue; for security issues use
 [`SECURITY.md`](SECURITY.md). The roadmap is in [`ROADMAP.md`](ROADMAP.md).
+
+## Thanks
+
+- **Marco Capitanio ("Cap")** for 3D-printing the DIN enclosure and for the test assembly
+  (12/12/2026).
 
 ## Other approaches
 

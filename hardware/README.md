@@ -6,7 +6,7 @@ Tutto quello che serve per costruire le schede. Licenza **CERN-OHL-P-2.0**:
 | Cartella / file | Cosa contiene |
 |---|---|
 | [`pcb/`](pcb/) | **SCS-FE1 v3**: front-end per il bus SCS, 56 × 32 mm, schema, Gerber, BOM/CPL JLCPCB e gli script che generano tutto |
-| [`enclosure/`](enclosure/) | Scatola DIN da 1 modulo per PCB v3 + XIAO ESP32S3: STL, STEP e modello FreeCAD |
+| [`enclosure/`](enclosure/) | Scatola DIN da 1 modulo per PCB v3 + XIAO ESP32S3: STL, STEP, modello FreeCAD e foto della stampa (12/12/2026, Marco Capitanio "Cap") |
 | [`BOM.md`](BOM.md) | Distinta completa dell'hardware, costi indicativi e alternative |
 
 ## La scheda in breve
@@ -60,5 +60,6 @@ Per la scatola: `python hardware/enclosure/gen_enclosure.py`.
 ## Stato
 
 La PCB v3 è **prodotta e provata** su un impianto reale del 2003 con KinCony KC868-A6 e Seeed XIAO
-ESP32S3. La scatola DIN è disegnata e verificata al calcolo, ma **non ancora stampata**. Dettagli e
-date: [`docs/12-prove-effettuate.md`](../docs/12-prove-effettuate.md).
+ESP32S3. La scatola DIN è **stampata e provata** il 12/12/2026 (Marco Capitanio "Cap"); PCB, XIAO,
+USB-C e coperchio sono OK. Dettagli e date:
+[`docs/12-prove-effettuate.md`](../docs/12-prove-effettuate.md).

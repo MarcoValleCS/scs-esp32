@@ -131,10 +131,12 @@ metallico porta l'antenna fuori dal metallo (o usa un quadro in plastica).
 - **Pin 5V**: è collegato direttamente al 5 V dell'USB. Come ingresso va usato solo con un diodo Schottky in serie
   (SS14 / 1N5819: anodo verso l'alimentatore, catodo sul pin 5V), così collegando il PC le due alimentazioni non
   si scontrano.
-- **Su guida DIN**: c'è una scatola stampabile da **1 modulo** per PCB v3 + XIAO in `hardware/enclosure/`
-  (README lì). La USB-C è sul fondo: si alimenta con un caricatore USB da 0,5–1 A e un cavo da USB-A a USB-C
-  che entra da sotto, dentro il quadro. La culla usa l'ingombro ufficiale della XIAO (**5,0 ± 0,20 mm**) e la
-  presa USB-C **mid-mount** che sporge **1,80 ± 0,10 mm**; l'apertura del fondo è 11 mm.
+- **Su guida DIN**: la scatola da **1 modulo** per PCB v3 + XIAO è **stampata e provata** il
+  12/12/2026 (Marco Capitanio "Cap"): la USB-C è sul fondo e si alimenta con un caricatore USB da
+  0,5–1 A e un cavo da USB-A a USB-C che entra da sotto, dentro il quadro. La culla usa l'ingombro
+  ufficiale della XIAO (**5,0 ± 0,20 mm**) e la presa USB-C **mid-mount** che sporge
+  **1,80 ± 0,10 mm**; l'apertura del fondo è 11 mm. Foto e dettagli:
+  [`hardware/enclosure/`](../hardware/enclosure/README.md).
 - Con un alimentatore a 230 V: 5 V da 1 modulo (es. Mean Well HDR-15-5) + diodo. Oppure, se nel quadro c'è già
   un 12 V, un piccolo step-down 12 → 5 V.
 - **Senza alimentatore a 230 V** ci sono due strade, nessuna ancora provata:

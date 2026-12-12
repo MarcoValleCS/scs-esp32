@@ -59,7 +59,7 @@ Dettagli, misure e date in [`docs/12-prove-effettuate.md`](docs/12-prove-effettu
 |---|---|
 | **PCB SCS-FE1 v3** | ✅ funziona (prodotta da JLCPCB); sull'impianto di prova soglia `thr 74` |
 | PCB SCS-FE1 v2, front-end v1 su millefori | ❌ non funzionano, non usarle (`docs/09`) |
-| Scatola DIN da 1 modulo (PCB v3 + XIAO) | ⚪ disegnata, non ancora stampata |
+| Scatola DIN da 1 modulo (PCB v3 + XIAO) | ✅ stampata e provata il 12/12/2026 (grazie a Marco Capitanio "Cap") |
 | Bluetooth verso il telefono | ⚪ compilato, non provato |
 | Comandi agli attuatori F412 del controllo carichi | ⚪ di solito non hanno indirizzo A/PL (`docs/02` §7) |
 
@@ -106,6 +106,12 @@ Dettagli, misure e date in [`docs/12-prove-effettuate.md`](docs/12-prove-effettu
 | Scatola DIN da 1 modulo (anteprima) | Profilo |
 |---|---|
 | ![Scatola DIN](hardware/enclosure/anteprima_3d.png) | ![Profilo della scatola](hardware/enclosure/anteprima_profilo.png) |
+
+| Scatola DIN stampata, chiusa | Interno con PCB v3 e XIAO |
+|---|---|
+| ![Scatola DIN stampata](hardware/enclosure/foto_chiusa.jpg) | ![Interno della scatola con PCB e XIAO](hardware/enclosure/foto_aperta.jpg) |
+
+Altre foto della stampa e del montaggio: [`hardware/enclosure/README.md`](hardware/enclosure/README.md).
 
 La scheda è descritta da script Python: `gen_board.py` genera Gerber, BOM e CPL;
 `verifica_gerber.py` ricostruisce il circuito dai Gerber; `simula_frontend.py` simula ricezione,
@@ -219,6 +225,11 @@ separata. Modello di sicurezza, raccomandazioni e come segnalare un problema: [`
 Segnalazioni, misure su altri impianti e pull request sono benvenute. Prima di aprire una issue leggi
 [`CONTRIBUTING.md`](CONTRIBUTING.md); per i problemi di sicurezza usa [`SECURITY.md`](SECURITY.md).
 Le idee e le cose ancora da provare sono in [`ROADMAP.md`](ROADMAP.md).
+
+## Ringraziamenti
+
+- **Marco Capitanio ("Cap")** per aver stampato in 3D la scatola DIN e per il montaggio di prova
+  (12/12/2026).
 
 ## Altre strade
 

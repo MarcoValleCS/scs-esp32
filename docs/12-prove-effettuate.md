@@ -75,12 +75,12 @@ Il 5/12/2026 la XIAO ha trovato lo stesso risultato da sola: riposo ~27,3 V, sog
 | 5/12/2026 | Identità del bridge Hue presa dalla A6 (`hue mac`, 0.17.3) | ✅ Alexa ritrova le stesse luci, routine e gruppi; comandi vocali arrivano sul bus |
 | 5/12/2026 | Antenna esterna della XIAO sistemata | ✅ WiFi da −85/−90 dBm a −50 dBm |
 | 5/12/2026 | XIAO collegata al PC: riavvio ogni ~30 s (un programma del PC apre la porta COM) | ⚠️ non è un guasto: va alimentata da un caricatore; 0.17.5 non si blocca più sulla seriale e mostra in `/hue` da quanto è accesa |
+| 12/12/2026 | **Scatola DIN stampata e provata** da Marco Capitanio ("Cap") | ✅ PCB v3, XIAO, USB-C e coperchio OK |
 
 ## 5. Non ancora provato
 
 | Cosa | Stato |
 |---|---|
-| Scatola DIN stampata (`hardware/enclosure/`) | ⚪ disegnata e controllata dallo script, non ancora stampata; accoppiamento XIAO verificato il 7/12/2026 con le quote ufficiali |
 | Alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN | ⚪ solo ipotesi (`docs/11` §5) |
 | Comandi ai F412 del controllo carichi | ⚪ di solito non hanno A/PL (`docs/02` §7) |
 | Ponticello J3 "TX+" chiuso (carico 50 Ω) | ⚪ non è servito: con 100 Ω la trasmissione funziona |
@@ -108,10 +108,14 @@ Si rilanciano dopo ogni modifica:
 
 ## 7. Foto
 
-Foto reali dell'8/12/2026, scattate durante le prove:
+Foto reali dell'8 e 12/12/2026, scattate durante le prove:
 
 | Foto | Cosa mostra |
 |---|---|
+| [`../hardware/enclosure/foto_chiusa.jpg`](../hardware/enclosure/foto_chiusa.jpg) | scatola DIN chiusa, con le 4 viti e la USB-C sul fondo |
+| [`../hardware/enclosure/foto_aperta.jpg`](../hardware/enclosure/foto_aperta.jpg) | interno della scatola con PCB v3 e XIAO |
+| [`../hardware/enclosure/foto_profilo.jpg`](../hardware/enclosure/foto_profilo.jpg) | profilo della scatola e gancio per guida DIN |
+| [`../hardware/enclosure/foto_interna.jpg`](../hardware/enclosure/foto_interna.jpg) | dettaglio interno con i fili di J2 |
 | [`../hardware/pcb/foto_scs-fe1_v3.jpg`](../hardware/pcb/foto_scs-fe1_v3.jpg) | PCB SCS-FE1 v3 montata da JLCPCB, vista dal lato componenti |
 | [`../hardware/pcb/foto_scs-fe1_v3_collegata.jpg`](../hardware/pcb/foto_scs-fe1_v3_collegata.jpg) | la stessa PCB con i cinque fili di J2 |
 | [`img/xiao_esp32s3_antenna.jpg`](img/xiao_esp32s3_antenna.jpg) | XIAO ESP32S3 con l'antenna esterna U.FL |
@@ -120,4 +124,5 @@ Foto reali dell'8/12/2026, scattate durante le prove:
 | [`img/alexa_dispositivi.png`](img/alexa_dispositivi.png) | le luci SCS nell'app Alexa |
 | [`img/home_assistant_luci.png`](img/home_assistant_luci.png) | le luci SCS nella dashboard di Home Assistant |
 
-I nomi delle stanze nelle schermate sono quelli dell'impianto di prova.
+I nomi delle stanze nelle schermate sono quelli dell'impianto di prova. La scatola DIN è stata
+stampata e provata da **Marco Capitanio ("Cap")** il 12/12/2026.

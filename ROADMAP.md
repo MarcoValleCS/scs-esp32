@@ -15,7 +15,7 @@ lì va considerato **progettato ma non provato**.
 
 ## Hardware
 
-- [ ] Stampare e provare la scatola DIN da 1 modulo (`hardware/enclosure/`)
+- [x] Stampare e provare la scatola DIN da 1 modulo (`hardware/enclosure/`) — stampata e provata il 12/12/2026 da Marco Capitanio ("Cap")
 - [ ] Provare l'alimentazione dal bus o dai morsetti 1-2 dell'E46ADCN (`docs/11` §5)
 - [ ] Provare il ponticello J3 "TX+" (carico 50 Ω) su un impianto con bus più "duro"
 - [ ] Misurare il comportamento su impianti diversi dal 2003 di prova (livelli, soglia, disturbi)

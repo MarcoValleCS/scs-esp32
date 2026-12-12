@@ -31,7 +31,7 @@ Le prove sull'impianto sono in [`docs/12-prove-effettuate.md`](docs/12-prove-eff
 | **PCB SCS-FE1 v3** (3/11/2026; valori del ricevitore aggiornati il 6/11/2026) | ✅ funziona, provata con KinCony KC868-A6 e Seeed XIAO ESP32S3 |
 | PCB SCS-FE1 v2 | ❌ non funziona (footprint specchiati, C1 sul nodo di misura); file rimossi |
 | Front-end v1 su millefori | storico, non usarlo |
-| Scatola DIN da 1 modulo per PCB v3 + XIAO (5/12/2026; accoppiamento XIAO verificato il 7/12/2026: USB-C mid-mount, ingombro 5,0 mm, finestra 11 mm, asole per lo stagno; 8/12/2026: molla DIN da 1,6 mm invece di 1,4, modello FreeCAD modificabile e STEP) | ⚪ disegnata, non ancora stampata |
+| Scatola DIN da 1 modulo per PCB v3 + XIAO (5/12/2026; accoppiamento XIAO verificato il 7/12/2026: USB-C mid-mount, ingombro 5,0 mm, finestra 11 mm, asole per lo stagno; 8/12/2026: molla DIN da 1,6 mm invece di 1,4, modello FreeCAD modificabile e STEP; **12/12/2026: stampata e provata da Marco Capitanio "Cap"**) | ✅ stampata e provata: PCB, XIAO, USB-C e coperchio OK |
 
 ## Repository
 
@@ -39,3 +39,4 @@ Le prove sull'impianto sono in [`docs/12-prove-effettuate.md`](docs/12-prove-eff
 |---|---|
 | 8/12/2026 | Preparazione della pubblicazione su GitHub: README italiano e inglese, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, template per issue e pull request, CI (link, versioni, sincronia dei sorgenti, build dei due ambienti PlatformIO), `docs/13-pubblicazione-github.md`. Verificata la compilazione PlatformIO 6.13.0 di `esp32dev` e `xiao_esp32s3`. |
 | 8/12/2026 | Aggiunte foto reali: PCB SCS-FE1 v3 montata e cablata, XIAO con antenna esterna, attuatore BTicino del controllo carichi, installazione con alimentatore USB e schermate di Alexa e Home Assistant (`hardware/pcb/foto_*.jpg`, `docs/img/`). |
+| 12/12/2026 | Aggiunte le foto della scatola DIN stampata e provata (`hardware/enclosure/foto_*.jpg`); ringraziamento a Marco Capitanio ("Cap") per la stampa 3D. |

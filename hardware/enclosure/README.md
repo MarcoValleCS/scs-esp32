@@ -1,5 +1,9 @@
 # Scatola DIN da 1 modulo — SCS-FE1 v3 + XIAO ESP32S3
 
+> ✅ **Stampata e provata il 12/12/2026** da **Marco Capitanio ("Cap")**: la PCB SCS-FE1 v3 e la
+> XIAO entrano, il coperchio chiude e la USB-C è accessibile dal fondo. Foto nella sezione
+> [Foto](#foto).
+
 | File | Cosa è |
 |---|---|
 | `scatola_base.stl` | corpo con i ganci per la guida DIN (già orientato per la stampa: sul fianco) |
@@ -9,6 +13,19 @@
 | `gen_enclosure.py` | sorgente parametrico: rigenera gli STL e controlla che niente tocchi |
 | `esporta_step.py` | rigenera il modello FreeCAD e gli STEP dalle quote di `gen_enclosure.py` e li confronta |
 | `anteprima_profilo.png`, `anteprima_3d.png` | viste di controllo |
+| `foto_aperta.jpg`, `foto_interna.jpg`, `foto_chiusa.jpg`, `foto_profilo.jpg` | la stampa e il montaggio del 12/12/2026 |
+
+## Foto
+
+| Scatola chiusa | Interno: PCB v3 + XIAO |
+|---|---|
+| ![Scatola DIN chiusa](foto_chiusa.jpg) | ![Interno con PCB e XIAO](foto_aperta.jpg) |
+
+| Profilo e gancio DIN | Dettaglio interno |
+|---|---|
+| ![Profilo e gancio DIN](foto_profilo.jpg) | ![Dettaglio interno](foto_interna.jpg) |
+
+*Stampa e montaggio di prova del 12/12/2026, a cura di Marco Capitanio ("Cap").*
 
 **Ingombro del corpo**: 17,8 × 90 × 56 mm (i ganci DIN aggiungono ~4 mm dietro e la linguetta di sgancio
 ~4 mm sotto). Il frontale è alto 44,6 mm (finestra del coperchio del quadro: 45 mm) e la spalla sta a
@@ -132,3 +149,8 @@ Due cose da sapere:
 
 Per le modifiche di misura (larghezze, posizioni, giochi, fori) si può anche cambiare i parametri in cima a
 `gen_enclosure.py` e rilanciare i due script: restano i controlli e STL, STEP e FreeCAD si rigenerano insieme.
+
+## Ringraziamenti
+
+Grazie a **Marco Capitanio ("Cap")** per la stampa 3D della scatola e per il montaggio di prova
+(12/12/2026).

@@ -20,6 +20,7 @@ note di licenza nei file sorgente e nei file di produzione).
   scritto da zero.
 - Community e documentazione pubblica sul bus SCS (pagina Wikipedia "Bus SCS", forum, misure del
   livello fisico pubblicate dal progetto SCSGate) per livelli elettrici e indirizzamento.
+- **Marco Capitanio ("Cap")**: stampa 3D della scatola DIN e montaggio di prova (12/12/2026).
 
 ## Componenti di terze parti inclusi
 
